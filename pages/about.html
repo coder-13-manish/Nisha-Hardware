@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#1a2e5a">
+  <title>About Us — Nisha Hardware</title>
+  <meta name="description" content="Discover the story of Nisha Hardware. Your trusted plumbing, pipes, pumps, and sanitary supplies store at Raili English Chowk, 803221, Barh, Bihar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/homepage.css">
+  <link rel="stylesheet" href="../css/shop.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%231a2e5a'/><path d='M50 20 Q65 35 65 55 Q65 70 50 80 Q35 70 35 55 Q35 35 50 20Z' fill='%23f47b20'/></svg>">
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header" id="site-header">
+  <div class="container">
+    <div class="header__inner">
+      <button class="header__menu-toggle" onclick="openMobileNav()" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <a href="../index.html" class="header__logo" aria-label="Nisha Hardware — Home">
+        <div class="header__logo-mark">
+          <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="1.5"><path d="M12 2 Q18 8 18 14 Q18 20 12 22 Q6 20 6 14 Q6 8 12 2Z"/><circle cx="12" cy="12" r="2" fill="rgba(244,123,32,0.8)" stroke="none"/></svg>
+        </div>
+        <div class="header__logo-text">
+          <span class="header__logo-name">Nisha <span>Hardware</span></span>
+          <span class="header__logo-tagline">Everything Your Home Needs</span>
+        </div>
+      </a>
+
+      <div class="header__search">
+        <form class="search-form" id="search-form" action="shop.html" method="get" autocomplete="off">
+          <input class="search-form__input" type="search" name="q" id="search-input" placeholder="Search pumps, pipes, fittings..." aria-label="Search catalog">
+          <button class="search-form__btn" type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+        </form>
+        <div class="search-autocomplete" id="search-autocomplete"></div>
+      </div>
+
+      <div class="header__actions">
+        <a href="account.html" class="header__action-btn" aria-label="My Account" title="My Account">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="wishlist.html" class="header__action-btn" aria-label="Wishlist" title="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </a>
+        <button class="header__action-btn" onclick="openCart()" aria-label="Shopping Cart">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__action-badge header__action-badge--cart" id="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Site Navigation -->
+<nav class="site-nav">
+  <div class="container">
+    <div class="site-nav__inner">
+      <a href="../index.html" class="site-nav__link">Home</a>
+      <a href="shop.html" class="site-nav__link">Shop All</a>
+      <a href="shop.html?cat=water-pumps" class="site-nav__link">Water Pumps</a>
+      <a href="shop.html?cat=pipes" class="site-nav__link">Pipes</a>
+      <a href="shop.html?cat=pipe-fittings" class="site-nav__link">Pipe Fittings</a>
+      <a href="shop.html?cat=bathroom-fittings" class="site-nav__link">Bathroom Fittings</a>
+      <a href="offers.html" class="site-nav__link site-nav__link--offers">🎁 Offers</a>
+      <a href="contact.html" class="site-nav__link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header Banner -->
+<div class="page-banner" style="background:linear-gradient(135deg,var(--color-primary-dark),var(--color-primary))">
+  <div class="container">
+    <h1 class="page-banner__title">About Nisha Hardware</h1>
+    <p class="page-banner__sub">Delivering trust, genuine engineering, and honest pricing across Barh &amp; Bihar.</p>
+  </div>
+</div>
+
+<!-- Main About Content -->
+<main style="padding:var(--space-12) 0 var(--space-20)">
+  <div class="container">
+
+    <!-- Mission & Story Grid -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-12);align-items:center;margin-bottom:var(--space-16)" class="contact-grid-wrap">
+      <div>
+        <span class="badge badge--accent" style="margin-bottom:var(--space-3);display:inline-block">OUR STORY</span>
+        <h2 style="font-family:var(--font-display);font-size:clamp(1.75rem,3vw,2.25rem);color:var(--color-primary);margin-bottom:var(--space-4);line-height:var(--lh-tight)">
+          A Decade of Quality Plumbing & Hardware Solutions
+        </h2>
+        <p style="color:var(--color-text-secondary);font-size:var(--fs-base);line-height:var(--lh-relaxed);margin-bottom:var(--space-4)">
+          Founded in Barh, <strong>Nisha Hardware</strong> (Raili English Chowk, 803221) started with a clear mission: to provide genuine, tested plumbing supplies, water motors, pipes, and bathroom fittings at fair, transparent rates.
+        </p>
+        <p style="color:var(--color-text-secondary);font-size:var(--fs-base);line-height:var(--lh-relaxed)">
+          From individual homeowners building their dream house to contractors managing commercial multi-storey sites, thousands of customers trust us for authentic materials with standard gauge thickness, full warranties, and knowledgeable technical advice.
+        </p>
+      </div>
+
+      <div style="background:linear-gradient(135deg,var(--color-primary),var(--color-primary-dark));border-radius:var(--radius-2xl);padding:var(--space-8);color:white">
+        <h3 style="font-family:var(--font-display);font-size:var(--fs-xl);margin-bottom:var(--space-6)">Our Core Principles</h3>
+
+        <div style="display:flex;flex-direction:column;gap:var(--space-5)">
+          <div style="display:flex;gap:var(--space-4)">
+            <div style="width:36px;height:36px;background:rgba(255,255,255,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--color-accent)">✓</div>
+            <div>
+              <strong style="font-size:var(--fs-base)">100% Genuine Brands</strong>
+              <p style="font-size:var(--fs-xs);color:rgba(255,255,255,0.75);margin-top:2px">Zero counterfeit items. Direct manufacturer procurement with genuine ISI & ASTM standards.</p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:var(--space-4)">
+            <div style="width:36px;height:36px;background:rgba(255,255,255,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--color-accent)">✓</div>
+            <div>
+              <strong style="font-size:var(--fs-base)">Transparent Factory Pricing</strong>
+              <p style="font-size:var(--fs-xs);color:rgba(255,255,255,0.75);margin-top:2px">No hidden markups. Straightforward wholesale rates for both retail customers and contractors.</p>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:var(--space-4)">
+            <div style="width:36px;height:36px;background:rgba(255,255,255,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--color-accent)">✓</div>
+            <div>
+              <strong style="font-size:var(--fs-base)">On-Site Technical Sizing</strong>
+              <p style="font-size:var(--fs-xs);color:rgba(255,255,255,0.75);margin-top:2px">Our experienced staff calculates head loss, pipe diameters, and pump power so you never overpay for excess capacity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Key Stats Counter -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));gap:var(--space-6);margin-bottom:var(--space-16);text-align:center">
+      <div style="background:white;padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border)">
+        <div style="font-size:var(--fs-4xl);font-family:var(--font-display);font-weight:900;color:var(--color-accent)">15,000+</div>
+        <p style="font-size:var(--fs-sm);color:var(--color-text-secondary);font-weight:600;margin-top:4px">Happy Customers</p>
+      </div>
+
+      <div style="background:white;padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border)">
+        <div style="font-size:var(--fs-4xl);font-family:var(--font-display);font-weight:900;color:var(--color-primary)">1,200+</div>
+        <p style="font-size:var(--fs-sm);color:var(--color-text-secondary);font-weight:600;margin-top:4px">Products Stocked</p>
+      </div>
+
+      <div style="background:white;padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border)">
+        <div style="font-size:var(--fs-4xl);font-family:var(--font-display);font-weight:900;color:var(--color-accent)">10+</div>
+        <p style="font-size:var(--fs-sm);color:var(--color-text-secondary);font-weight:600;margin-top:4px">Years of Trust</p>
+      </div>
+
+      <div style="background:white;padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border)">
+        <div style="font-size:var(--fs-4xl);font-family:var(--font-display);font-weight:900;color:var(--color-primary)">100%</div>
+        <p style="font-size:var(--fs-sm);color:var(--color-text-secondary);font-weight:600;margin-top:4px">Authentic Brands</p>
+      </div>
+    </div>
+
+    <!-- Ready to Order CTA -->
+    <div style="background:var(--color-bg-alt);border-radius:var(--radius-2xl);border:1px solid var(--color-border);padding:var(--space-10);text-align:center">
+      <h3 style="font-family:var(--font-display);font-size:var(--fs-2xl);color:var(--color-primary);margin-bottom:var(--space-2)">Looking for Hardware or Water Pumps?</h3>
+      <p style="font-size:var(--fs-sm);color:var(--color-text-secondary);max-width:540px;margin:0 auto var(--space-6)">Browse our online catalog with fast delivery, or visit our retail counter at Raili English Chowk, 803221, Barh for direct purchases.</p>
+      <div style="display:flex;gap:var(--space-3);justify-content:center;flex-wrap:wrap">
+        <a href="shop.html" class="btn btn--primary btn--lg">Explore Products</a>
+        <a href="contact.html" class="btn btn--outline-primary btn--lg">Contact Us</a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- Site Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding:var(--space-8) 0;border-top:none">
+      <p class="footer-bottom__copy">© 2026 Nisha Hardware, Raili English Chowk, 803221, Barh. All rights reserved.</p>
+      <div class="footer-bottom__payments">
+        <span class="payment-icon">UPI</span>
+        <span class="payment-icon">Visa</span>
+        <span class="payment-icon">RuPay</span>
+        <span class="payment-icon">COD</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-sidebar__backdrop" onclick="closeCart()"></div>
+  <div class="cart-sidebar__panel">
+    <div class="cart-sidebar__header">
+      <h2 class="cart-sidebar__title">Shopping Cart <span id="cart-count">(0)</span></h2>
+      <button class="cart-sidebar__close" onclick="closeCart()">×</button>
+    </div>
+    <div class="cart-sidebar__items" id="cart-items"></div>
+    <div class="cart-sidebar__footer">
+      <div class="cart-totals">
+        <div class="cart-total-row"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+        <div class="cart-total-row"><span>Delivery</span><span id="cart-delivery">₹99</span></div>
+        <div class="cart-total-row cart-total-row--grand"><span>Total</span><span id="cart-total">₹0</span></div>
+      </div>
+      <div class="cart-sidebar__cta">
+        <a href="checkout.html" class="btn btn--primary btn--full" onclick="closeCart()">Proceed to Checkout</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+<!-- Scripts -->
+<script src="../js/data.js"></script>
+<script src="../js/components.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { Cart } = window.NH;
+  const { renderCartSidebar, initSearch } = window.NH_UI;
+  renderCartSidebar();
+  Cart.subscribe(() => renderCartSidebar());
+  initSearch(document.getElementById('search-input'), document.getElementById('search-autocomplete'));
+  document.getElementById('search-form')?.addEventListener('submit', e => {
+    e.preventDefault();
+    const q = document.getElementById('search-input')?.value.trim();
+    if (q) window.location.href = `shop.html?q=${encodeURIComponent(q)}`;
+  });
+});
+</script>
+</body>
+</html>

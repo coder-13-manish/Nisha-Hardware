@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — Nisha Hardware</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="admin.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%231a2e5a'/><path d='M50 20 Q65 35 65 55 Q65 70 50 80 Q35 70 35 55 Q35 35 50 20Z' fill='%23f47b20'/></svg>">
+</head>
+<body class="admin-body">
+
+<!-- Sidebar -->
+<aside class="admin-sidebar">
+  <div class="admin-sidebar__brand">
+    <div class="admin-sidebar__logo-mark">
+      <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="2" width="22" height="22"><path d="M12 2 Q18 8 18 14 Q18 20 12 22 Q6 20 6 14 Q6 8 12 2Z"/><circle cx="12" cy="12" r="2" fill="white" stroke="none"/></svg>
+    </div>
+    <div>
+      <div class="admin-sidebar__logo-text">Nisha <span>Hardware</span></div>
+      <span class="admin-sidebar__tag">Admin Portal</span>
+    </div>
+  </div>
+
+  <nav class="admin-nav">
+    <button class="admin-nav__item is-active" data-view="overview">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      Dashboard Overview
+    </button>
+    <button class="admin-nav__item" data-view="products">
+      <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      Products Catalog (<span id="sidebar-product-count">0</span>)
+    </button>
+    <button class="admin-nav__item" data-view="orders">
+      <svg viewBox="0 0 24 24"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+      Customer Orders (<span id="sidebar-order-count">0</span>)
+    </button>
+    <button class="admin-nav__item" data-view="settings">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      Store Configuration
+    </button>
+  </nav>
+
+  <div class="admin-sidebar__footer" style="display:flex;flex-direction:column;gap:var(--space-2)">
+    <a href="../index.html" class="admin-sidebar__visit-btn" target="_blank">
+      <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" fill="none" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      View Storefront ↗
+    </a>
+    <button type="button" id="btn-admin-logout" class="admin-sidebar__visit-btn" style="background:rgba(220,38,38,0.18);border-color:rgba(248,113,113,0.35);cursor:pointer;width:100%">
+      Sign Out
+    </button>
+  </div>
+</aside>
+
+<!-- Main Container -->
+<div class="admin-main">
+
+  <!-- Top Bar -->
+  <header class="admin-topbar">
+    <div>
+      <h1 class="admin-topbar__title" id="page-heading">Dashboard Overview</h1>
+      <p class="admin-topbar__sub" id="page-subheading">Welcome back to Nisha Hardware administration console</p>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:var(--space-3)">
+      <div style="display:flex;align-items:center;gap:6px;background:#ecfdf5;color:#059669;padding:4px 12px;border-radius:var(--radius-full);font-size:var(--fs-xs);font-weight:600">
+        <span style="width:8px;height:8px;background:#059669;border-radius:50%;display:inline-block"></span>
+        Storefront Online
+      </div>
+    </div>
+  </header>
+
+  <!-- Views -->
+  <div class="admin-container">
+
+    <!-- VIEW 1: OVERVIEW -->
+    <section id="view-overview" class="admin-view">
+      <!-- Stat Cards Grid -->
+      <div class="admin-stats-grid">
+        <div class="admin-stat-card">
+          <div class="admin-stat-card__icon" style="background:#ecfdf5;color:#059669">
+            <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-card__num" id="stat-revenue">₹0</div>
+            <div class="admin-stat-card__label">Total Sales Revenue</div>
+          </div>
+        </div>
+
+        <div class="admin-stat-card">
+          <div class="admin-stat-card__icon" style="background:#eff6ff;color:#2563eb">
+            <svg viewBox="0 0 24 24"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-card__num" id="stat-orders">0</div>
+            <div class="admin-stat-card__label">Total Customer Orders</div>
+          </div>
+        </div>
+
+        <div class="admin-stat-card">
+          <div class="admin-stat-card__icon" style="background:#fff7ed;color:#ea580c">
+            <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-card__num" id="stat-products">0</div>
+            <div class="admin-stat-card__label">Catalog Products</div>
+          </div>
+        </div>
+
+        <div class="admin-stat-card">
+          <div class="admin-stat-card__icon" style="background:#fef2f2;color:#dc2626">
+            <svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-card__num" id="stat-low-stock">0</div>
+            <div class="admin-stat-card__label">Low Stock Alerts</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Orders Card -->
+      <div class="admin-card">
+        <div class="admin-card__header">
+          <h2 class="admin-card__title">Recent Customer Orders</h2>
+          <button class="btn btn--outline-primary btn--sm" onclick="switchAdminView('orders')">View All Orders →</button>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Items</th>
+                <th>Total</th>
+                <th>Payment</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="overview-orders-tbody">
+              <!-- Rendered by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: PRODUCTS CATALOG -->
+    <section id="view-products" class="admin-view" style="display:none">
+      <div class="admin-card">
+        <div class="admin-card__header">
+          <div style="display:flex;align-items:center;gap:var(--space-3);flex:1;max-width:500px">
+            <input type="text" id="admin-product-search" placeholder="Search by name, brand, model..." style="width:100%;padding:0.6rem 0.875rem;border:1.5px solid #cbd5e1;border-radius:var(--radius-md);font-size:var(--fs-sm)">
+            <select id="admin-product-cat-filter" style="padding:0.6rem;border:1.5px solid #cbd5e1;border-radius:var(--radius-md);font-size:var(--fs-sm)">
+              <option value="">All Categories</option>
+              <option value="water-pumps">Water Pumps</option>
+              <option value="pipes">Pipes</option>
+              <option value="pipe-fittings">Pipe Fittings</option>
+              <option value="bathroom-fittings">Bathroom Fittings</option>
+              <option value="plumbing-hardware">Plumbing & Hardware</option>
+            </select>
+          </div>
+          <button class="btn btn--primary btn--sm" onclick="openProductModal()">+ Add New Product</button>
+        </div>
+
+        <div style="overflow-x:auto">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Brand</th>
+                <th>Price / MRP</th>
+                <th>Stock</th>
+                <th>Featured</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="admin-products-tbody">
+              <!-- Rendered by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: ORDERS MANAGEMENT -->
+    <section id="view-orders" class="admin-view" style="display:none">
+      <div class="admin-card">
+        <div class="admin-card__header">
+          <div style="display:flex;gap:var(--space-2);flex-wrap:wrap">
+            <button class="btn btn--primary btn--sm order-filter-btn" data-status="all">All Orders</button>
+            <button class="btn btn--ghost btn--sm order-filter-btn" data-status="Confirmed">Confirmed</button>
+            <button class="btn btn--ghost btn--sm order-filter-btn" data-status="Dispatched">Dispatched</button>
+            <button class="btn btn--ghost btn--sm order-filter-btn" data-status="Delivered">Delivered</button>
+            <button class="btn btn--ghost btn--sm order-filter-btn" data-status="Cancelled">Cancelled</button>
+          </div>
+        </div>
+
+        <div style="overflow-x:auto">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer & Address</th>
+                <th>Phone</th>
+                <th>Date</th>
+                <th>Items</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Change Status</th>
+              </tr>
+            </thead>
+            <tbody id="admin-orders-tbody">
+              <!-- Rendered by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: STORE SETTINGS -->
+    <section id="view-settings" class="admin-view" style="display:none">
+      <div class="admin-card">
+        <div class="admin-card__header">
+          <div>
+            <h2 class="admin-card__title">Storefront Configuration</h2>
+            <p style="font-size:var(--fs-xs);color:var(--color-text-muted);margin-top:2px">Updates contact numbers, addresses, and delivery rules across the storefront.</p>
+          </div>
+          <button class="btn btn--primary" id="btn-save-settings">Save Store Settings</button>
+        </div>
+
+        <div style="padding:var(--space-6)">
+          <form id="settings-form" class="admin-form-grid">
+            <div class="admin-form-group">
+              <label>Store Name</label>
+              <input type="text" id="set-name" required>
+            </div>
+
+            <div class="admin-form-group">
+              <label>Tagline</label>
+              <input type="text" id="set-tagline" required>
+            </div>
+
+            <div class="admin-form-group">
+              <label>Official Phone Number (Displayed on Store)</label>
+              <input type="text" id="set-phone" required placeholder="+91 76670 88102">
+            </div>
+
+            <div class="admin-form-group">
+              <label>WhatsApp Number (for 1-click customer chat & orders)</label>
+              <input type="text" id="set-wa" required placeholder="917667088102">
+            </div>
+
+            <div class="admin-form-group">
+              <label>Store Email Address</label>
+              <input type="email" id="set-email" required placeholder="manish.kumar001aa@gmail.com">
+            </div>
+
+            <div class="admin-form-group">
+              <label>GSTIN Number</label>
+              <input type="text" id="set-gstin" placeholder="10AAAAA0000A1Z5">
+            </div>
+
+            <div class="admin-form-group" style="grid-column:1/-1">
+              <label>Physical Store Street Address</label>
+              <input type="text" id="set-address" required placeholder="Raili English Chowk">
+            </div>
+
+            <div class="admin-form-group">
+              <label>City</label>
+              <input type="text" id="set-city" required value="Barh">
+            </div>
+
+            <div class="admin-form-group">
+              <label>State</label>
+              <input type="text" id="set-state" required value="Bihar">
+            </div>
+
+            <div class="admin-form-group">
+              <label>PIN Code</label>
+              <input type="text" id="set-pincode" required value="803221">
+            </div>
+
+            <div class="admin-form-group">
+              <label>Business Operating Hours</label>
+              <input type="text" id="set-hours" required placeholder="Mon – Sat: 8:30 AM – 8:30 PM (Sun: 9:30 AM – 4:00 PM)">
+            </div>
+
+            <div class="admin-form-group" style="grid-column:1/-1">
+              <label>Announcement Bar Text (Marquee banner on top of site)</label>
+              <input type="text" id="set-announcement" required>
+            </div>
+
+            <div class="admin-form-group">
+              <label>Standard Delivery Fee (₹)</label>
+              <input type="number" id="set-delivery" required min="0" value="99">
+            </div>
+
+            <div class="admin-form-group">
+              <label>Free Delivery Threshold (₹)</label>
+              <input type="number" id="set-free-threshold" required min="0" value="999">
+            </div>
+
+            <div class="admin-form-group" style="grid-column:1/-1">
+              <label>Serviceable PIN Codes (Comma separated 6-digit codes)</label>
+              <textarea id="set-pincodes" rows="3" placeholder="803221, 803211, 803212, ..."></textarea>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<!-- Add / Edit Product Modal -->
+<div id="product-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:1000;align-items:center;justify-content:center;padding:var(--space-4);overflow-y:auto">
+  <div style="background:white;border-radius:var(--radius-2xl);padding:var(--space-8);max-width:720px;width:100%;box-shadow:var(--shadow-2xl);position:relative;max-height:90vh;overflow-y:auto">
+    <button onclick="closeProductModal()" style="position:absolute;top:var(--space-4);right:var(--space-4);background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--color-text-muted)">×</button>
+    <h2 style="font-size:var(--fs-xl);font-weight:var(--fw-bold);color:var(--color-primary);margin-bottom:var(--space-4)" id="prod-modal-title">Add New Product</h2>
+
+    <form id="product-modal-form" style="display:flex;flex-direction:column;gap:var(--space-4)">
+      <input type="hidden" id="edit-prod-id">
+
+      <div class="admin-form-group">
+        <label>Product Name *</label>
+        <input type="text" id="m-prod-name" required placeholder="e.g. Domestic Water Pump 0.5 HP">
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+        <div class="admin-form-group">
+          <label>Category *</label>
+          <select id="m-prod-category" required>
+            <option value="water-pumps">Water Pumps & Motors</option>
+            <option value="pipes">Pipes</option>
+            <option value="pipe-fittings">Pipe Fittings</option>
+            <option value="bathroom-fittings">Bathroom Fittings</option>
+            <option value="plumbing-hardware">Plumbing & Hardware</option>
+          </select>
+        </div>
+        <div class="admin-form-group">
+          <label>Brand Name</label>
+          <input type="text" id="m-prod-brand" placeholder="e.g. Kirloskar / Astral">
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:var(--space-4)">
+        <div class="admin-form-group">
+          <label>Selling Price (₹) *</label>
+          <input type="number" id="m-prod-price" required min="1">
+        </div>
+        <div class="admin-form-group">
+          <label>MRP (₹) *</label>
+          <input type="number" id="m-prod-mrp" required min="1">
+        </div>
+        <div class="admin-form-group">
+          <label>Stock Count *</label>
+          <input type="number" id="m-prod-stock" required min="0" value="20">
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+        <div class="admin-form-group">
+          <label>Model / SKU Number</label>
+          <input type="text" id="m-prod-model" placeholder="e.g. NH-WP-01">
+        </div>
+        <div class="admin-form-group">
+          <label>Pricing Unit</label>
+          <select id="m-prod-unit">
+            <option value="piece">Per Piece</option>
+            <option value="meter">Per Meter</option>
+            <option value="pack">Per Pack</option>
+            <option value="coil">Per Coil</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="admin-form-group">
+        <label>Product Image Path / URL</label>
+        <input type="text" id="m-prod-image" placeholder="e.g. assets/products/p-001.jpg or https://...">
+      </div>
+
+      <div class="admin-form-group">
+        <label>Product Description</label>
+        <textarea id="m-prod-desc" rows="3" placeholder="Overview, power, materials, suitable applications..."></textarea>
+      </div>
+
+      <div style="display:flex;gap:var(--space-6);margin-top:var(--space-2)">
+        <label class="filter-checkbox" style="font-size:var(--fs-sm)">
+          <input type="checkbox" id="m-prod-featured">
+          Feature on Homepage
+        </label>
+        <label class="filter-checkbox" style="font-size:var(--fs-sm)">
+          <input type="checkbox" id="m-prod-active" checked>
+          Active for Sale
+        </label>
+      </div>
+
+      <div style="display:flex;gap:var(--space-3);margin-top:var(--space-4)">
+        <button type="submit" class="btn btn--primary" style="flex:1">Save Product</button>
+        <button type="button" class="btn btn--ghost" onclick="closeProductModal()">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+<!-- Scripts -->
+<script src="../js/data.js"></script>
+<script src="../js/components.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

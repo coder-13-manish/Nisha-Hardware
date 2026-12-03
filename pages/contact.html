@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#1a2e5a">
+  <title>Contact Us — Nisha Hardware</title>
+  <meta name="description" content="Get in touch with Nisha Hardware at Raili English Chowk, 803221, Barh. Call +91 76670 88102, email manish.kumar001aa@gmail.com, or message us on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/homepage.css">
+  <link rel="stylesheet" href="../css/shop.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%231a2e5a'/><path d='M50 20 Q65 35 65 55 Q65 70 50 80 Q35 70 35 55 Q35 35 50 20Z' fill='%23f47b20'/></svg>">
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announce-bar">
+  <div class="container">
+    <div class="announce-bar__inner">
+      <div class="announce-bar__marquee-wrap">
+        <div class="announce-bar__marquee">
+          <span>Call our Barh store: +91 76670 88102</span>
+          <span>Email: manish.kumar001aa@gmail.com</span>
+          <span>Free delivery on orders above ₹999</span>
+        </div>
+      </div>
+      <div class="announce-bar__links">
+        <a href="shop.html" class="announce-bar__link">Shop Products</a>
+        <a href="offers.html" class="announce-bar__link">View Offers</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header" id="site-header">
+  <div class="container">
+    <div class="header__inner">
+      <button class="header__menu-toggle" onclick="openMobileNav()" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <a href="../index.html" class="header__logo" aria-label="Nisha Hardware — Home">
+        <div class="header__logo-mark">
+          <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="1.5"><path d="M12 2 Q18 8 18 14 Q18 20 12 22 Q6 20 6 14 Q6 8 12 2Z"/><circle cx="12" cy="12" r="2" fill="rgba(244,123,32,0.8)" stroke="none"/></svg>
+        </div>
+        <div class="header__logo-text">
+          <span class="header__logo-name">Nisha <span>Hardware</span></span>
+          <span class="header__logo-tagline">Everything Your Home Needs</span>
+        </div>
+      </a>
+
+      <div class="header__search">
+        <form class="search-form" id="search-form" action="shop.html" method="get" autocomplete="off">
+          <input class="search-form__input" type="search" name="q" id="search-input" placeholder="Search pumps, pipes, fittings..." aria-label="Search catalog">
+          <button class="search-form__btn" type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+        </form>
+        <div class="search-autocomplete" id="search-autocomplete"></div>
+      </div>
+
+      <div class="header__actions">
+        <a href="account.html" class="header__action-btn" aria-label="My Account" title="My Account">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="wishlist.html" class="header__action-btn" aria-label="Wishlist" title="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="header__action-badge header__action-badge--wishlist" style="display:none">0</span>
+        </a>
+        <button class="header__action-btn" onclick="openCart()" aria-label="Shopping Cart" title="Shopping Cart">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__action-badge header__action-badge--cart" id="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Site Navigation -->
+<nav class="site-nav">
+  <div class="container">
+    <div class="site-nav__inner">
+      <a href="../index.html" class="site-nav__link">Home</a>
+      <a href="shop.html" class="site-nav__link">Shop All</a>
+      <a href="shop.html?cat=water-pumps" class="site-nav__link">Water Pumps</a>
+      <a href="shop.html?cat=pipes" class="site-nav__link">Pipes</a>
+      <a href="shop.html?cat=pipe-fittings" class="site-nav__link">Pipe Fittings</a>
+      <a href="shop.html?cat=bathroom-fittings" class="site-nav__link">Bathroom Fittings</a>
+      <a href="shop.html?cat=plumbing-hardware" class="site-nav__link">Plumbing & Hardware</a>
+      <a href="offers.html" class="site-nav__link site-nav__link--offers">🎁 Offers</a>
+      <a href="contact.html" class="site-nav__link is-active">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header Banner -->
+<div class="page-banner">
+  <div class="container">
+    <h1 class="page-banner__title">Contact Us & Support</h1>
+    <p class="page-banner__sub">We are here to answer your plumbing questions, arrange deliveries, or assist with orders.</p>
+  </div>
+</div>
+
+<!-- Main Contact Content -->
+<main style="padding:var(--space-12) 0 var(--space-16)">
+  <div class="container">
+
+    <!-- Contact Cards Grid -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));gap:var(--space-6);margin-bottom:var(--space-12)">
+
+      <!-- Phone Card -->
+      <div style="background:white;padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border);text-align:center">
+        <div style="width:52px;height:52px;background:var(--color-primary-xlight);color:var(--color-primary);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-4)">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <h3 style="font-size:var(--fs-md);font-weight:var(--fw-bold);color:var(--color-primary);margin-bottom:4px">Phone Support</h3>
+        <p style="font-size:var(--fs-xs);color:var(--color-text-muted);margin-bottom:var(--space-3)">Call our technical team</p>
+        <a id="cnt-phone-link" href="tel:+917667088102" style="font-size:var(--fs-base);font-weight:var(--fw-bold);color:var(--color-accent);text-decoration:none">+91 76670 88102</a>
+      </div>
+
+      <!-- Email Card -->
+      <div style="background:white;padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border);text-align:center">
+        <div style="width:52px;height:52px;background:#eef2ff;color:var(--color-primary);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-4)">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <h3 style="font-size:var(--fs-md);font-weight:var(--fw-bold);color:var(--color-primary);margin-bottom:4px">Email Us</h3>
+        <p style="font-size:var(--fs-xs);color:var(--color-text-muted);margin-bottom:var(--space-3)">Quotes & customer support</p>
+        <a id="cnt-email-link" href="mailto:manish.kumar001aa@gmail.com" style="font-size:var(--fs-sm);font-weight:var(--fw-bold);color:var(--color-accent);text-decoration:none;word-break:break-all">manish.kumar001aa@gmail.com</a>
+      </div>
+
+      <!-- WhatsApp Card -->
+      <div style="background:white;padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border);text-align:center">
+        <div style="width:52px;height:52px;background:#ecfdf5;color:#10b981;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-4)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.9 0C5.335 0 .007 5.328 0 11.893c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.328 11.897-11.893 0-3.18-1.23-6.162-3.468-8.41A11.82 11.82 0 0 0 11.9 0z"/></svg>
+        </div>
+        <h3 style="font-size:var(--fs-md);font-weight:var(--fw-bold);color:var(--color-primary);margin-bottom:4px">WhatsApp Chat</h3>
+        <p style="font-size:var(--fs-xs);color:var(--color-text-muted);margin-bottom:var(--space-3)">Quick quotes & photo inquiries</p>
+        <a id="cnt-wa-link" href="#" target="_blank" rel="noopener noreferrer" style="font-size:var(--fs-base);font-weight:var(--fw-bold);color:#059669;text-decoration:none">Chat on WhatsApp →</a>
+      </div>
+
+      <!-- Address Card -->
+      <div style="background:white;padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border);text-align:center">
+        <div style="width:52px;height:52px;background:var(--color-accent-xlight);color:var(--color-accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-4)">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3 style="font-size:var(--fs-md);font-weight:var(--fw-bold);color:var(--color-primary);margin-bottom:4px">Store & Warehouse</h3>
+        <p style="font-size:var(--fs-xs);color:var(--color-text-secondary);line-height:var(--lh-normal)" id="cnt-address-text">
+          Raili English Chowk, 803221, Barh, Bihar
+        </p>
+      </div>
+
+      <!-- Business Hours Card -->
+      <div style="background:white;padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border);text-align:center">
+        <div style="width:52px;height:52px;background:var(--color-bg-alt);color:var(--color-primary);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-4)">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3 style="font-size:var(--fs-md);font-weight:var(--fw-bold);color:var(--color-primary);margin-bottom:4px">Business Hours</h3>
+        <p style="font-size:var(--fs-xs);color:var(--color-text-secondary);line-height:var(--lh-normal)" id="cnt-hours-text">
+          Mon – Sat: 8:30 AM – 8:30 PM<br>Sunday: 9:30 AM – 4:00 PM
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Contact Form & Map Section -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-8);align-items:start;margin-bottom:var(--space-16)" class="contact-grid-wrap">
+
+      <!-- Send Inquiry Form -->
+      <div style="background:white;padding:var(--space-8);border-radius:var(--radius-xl);border:1px solid var(--color-border)">
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-xl);color:var(--color-primary);margin-bottom:var(--space-2)">Send an Inquiry</h2>
+        <p style="font-size:var(--fs-xs);color:var(--color-text-muted);margin-bottom:var(--space-6)">Leave your details and requirements. Our hardware specialists will respond within 2-4 business hours.</p>
+
+        <form id="contact-inquiry-form" style="display:flex;flex-direction:column;gap:var(--space-4)">
+          <div class="form-group">
+            <label class="form-label" for="cnt-name">Your Full Name *</label>
+            <input class="form-input" type="text" id="cnt-name" required placeholder="e.g. Rajesh Sharma">
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+            <div class="form-group">
+              <label class="form-label" for="cnt-phone">Mobile Phone *</label>
+              <input class="form-input" type="tel" id="cnt-phone" required placeholder="10-digit number">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cnt-email">Email Address *</label>
+              <input class="form-input" type="email" id="cnt-email" required placeholder="you@example.com">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="cnt-subject">Inquiry Subject</label>
+            <select class="form-input" id="cnt-subject">
+              <option value="Product Technical Inquiry">Product Technical Inquiry</option>
+              <option value="Bulk Contractor Quotation">Bulk Contractor Quotation</option>
+              <option value="Order Tracking / Delivery">Order Tracking / Delivery</option>
+              <option value="Water Pump Selection Help">Water Pump Selection Help</option>
+              <option value="Returns or Warranty Claim">Returns or Warranty Claim</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="cnt-message">Message / Details *</label>
+            <textarea class="form-input" id="cnt-message" required rows="4" placeholder="Mention item name, sizes, quantities, or specific questions..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary" style="margin-top:var(--space-2)">
+            Send Message →
+          </button>
+        </form>
+      </div>
+
+      <!-- Store Visit & Map Card -->
+      <div style="background:white;border-radius:var(--radius-xl);border:1px solid var(--color-border);overflow:hidden">
+        <div style="padding:var(--space-6);background:var(--color-primary);color:white">
+          <h3 style="font-family:var(--font-display);font-size:var(--fs-lg);margin-bottom:var(--space-1)">Visit Our Retail Counter</h3>
+          <p style="font-size:var(--fs-xs);color:rgba(255,255,255,0.8)">Complete display of pumps, pipes, fitting elbows, and modern bathroom faucets.</p>
+        </div>
+
+        <div style="padding:var(--space-6)">
+          <div style="background:var(--color-bg);border:1px dashed var(--color-border);border-radius:var(--radius-lg);padding:var(--space-8);text-align:center;margin-bottom:var(--space-4)">
+            <svg viewBox="0 0 24 24" width="40" height="40" stroke="var(--color-primary)" fill="none" stroke-width="1.75" style="margin-bottom:var(--space-2)"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <h4 style="font-weight:var(--fw-bold);color:var(--color-primary);font-size:var(--fs-base)">Nisha Hardware — Barh</h4>
+            <p style="font-size:var(--fs-xs);color:var(--color-text-secondary);margin-top:4px">Raili English Chowk, 803221, Barh, Bihar</p>
+            <a href="https://maps.google.com/?q=Raili+English+Chowk+Barh+803221" target="_blank" rel="noopener noreferrer" class="btn btn--outline-primary btn--sm" style="margin-top:var(--space-4)">
+              Open in Google Maps ↗
+            </a>
+          </div>
+
+          <div style="border-top:1px solid var(--color-border);padding-top:var(--space-4);font-size:var(--fs-xs);color:var(--color-text-secondary);line-height:var(--lh-normal)">
+            <strong>Free Parking Available:</strong> Ample parking space available for pickup vehicles, tempo trucks, and customer cars.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FAQ Accordion Section -->
+    <section id="faq" style="background:white;border-radius:var(--radius-2xl);border:1px solid var(--color-border);padding:var(--space-10)">
+      <div style="text-align:center;max-width:600px;margin:0 auto var(--space-8)">
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-2xl);color:var(--color-primary);margin-bottom:var(--space-2)">Frequently Asked Questions</h2>
+        <p style="font-size:var(--fs-sm);color:var(--color-text-muted)">Everything you need to know about ordering, delivery, and products.</p>
+      </div>
+
+      <div style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:var(--space-3)" id="faq-list">
+
+        <!-- FAQ Item 1 -->
+        <div class="faq-item" style="border:1px solid var(--color-border);border-radius:var(--radius-lg);overflow:hidden">
+          <button class="faq-question" style="width:100%;text-align:left;padding:var(--space-4) var(--space-5);background:var(--color-bg);border:none;cursor:pointer;font-weight:var(--fw-semibold);font-size:var(--fs-sm);color:var(--color-primary);display:flex;align-items:center;justify-content:space-between">
+            <span>How do I choose between a 0.5 HP and 1 HP water pump?</span>
+            <span style="font-size:1.2rem;transition:transform 0.2s">+</span>
+          </button>
+          <div class="faq-answer" style="display:none;padding:var(--space-4) var(--space-5);background:white;font-size:var(--fs-sm);color:var(--color-text-secondary);line-height:var(--lh-relaxed)">
+            For single or two-storey independent houses (up to 30 feet overhead tank height), a 0.5 HP domestic pump is usually sufficient. For 3-storey buildings or deeper ground-level sumps requiring high flow, a 1.0 HP pump is recommended. Call our support for customized sizing.
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="faq-item" style="border:1px solid var(--color-border);border-radius:var(--radius-lg);overflow:hidden">
+          <button class="faq-question" style="width:100%;text-align:left;padding:var(--space-4) var(--space-5);background:var(--color-bg);border:none;cursor:pointer;font-weight:var(--fw-semibold);font-size:var(--fs-sm);color:var(--color-primary);display:flex;align-items:center;justify-content:space-between">
+            <span>What is the difference between CPVC and UPVC pipes?</span>
+            <span style="font-size:1.2rem;transition:transform 0.2s">+</span>
+          </button>
+          <div class="faq-answer" style="display:none;padding:var(--space-4) var(--space-5);background:white;font-size:var(--fs-sm);color:var(--color-text-secondary);line-height:var(--lh-relaxed)">
+            CPVC (Chlorinated PVC) is designed specifically to withstand both hot and cold potable water up to 93°C, making it essential for bathroom geysers and kitchen hot water lines. UPVC is ideal for cold water supply, outdoor plumbing, and rainwater harvesting.
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="faq-item" style="border:1px solid var(--color-border);border-radius:var(--radius-lg);overflow:hidden">
+          <button class="faq-question" style="width:100%;text-align:left;padding:var(--space-4) var(--space-5);background:var(--color-bg);border:none;cursor:pointer;font-weight:var(--fw-semibold);font-size:var(--fs-sm);color:var(--color-primary);display:flex;align-items:center;justify-content:space-between">
+            <span>Is Cash on Delivery (COD) available in my area?</span>
+            <span style="font-size:1.2rem;transition:transform 0.2s">+</span>
+          </button>
+          <div class="faq-answer" style="display:none;padding:var(--space-4) var(--space-5);background:white;font-size:var(--fs-sm);color:var(--color-text-secondary);line-height:var(--lh-relaxed)">
+            Yes! Cash on Delivery is available for all standard pin codes across Barh, Patna, and surrounding districts in Bihar. You can also pay the delivery executive using any UPI app (GPay/PhonePe/Paytm QR).
+          </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="faq-item" style="border:1px solid var(--color-border);border-radius:var(--radius-lg);overflow:hidden">
+          <button class="faq-question" style="width:100%;text-align:left;padding:var(--space-4) var(--space-5);background:var(--color-bg);border:none;cursor:pointer;font-weight:var(--fw-semibold);font-size:var(--fs-sm);color:var(--color-primary);display:flex;align-items:center;justify-content:space-between">
+            <span>Do you offer special contractor or wholesale pricing?</span>
+            <span style="font-size:1.2rem;transition:transform 0.2s">+</span>
+          </button>
+          <div class="faq-answer" style="display:none;padding:var(--space-4) var(--space-5);background:white;font-size:var(--fs-sm);color:var(--color-text-secondary);line-height:var(--lh-relaxed)">
+            Yes! We provide bulk discounts for licensed plumbing contractors, builders, and large construction projects. Send us your project bill of materials (BOM) over WhatsApp or email for immediate trade quotations.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- Site Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding:var(--space-8) 0;border-top:none">
+      <p class="footer-bottom__copy">© 2026 Nisha Hardware, Raili English Chowk, 803221, Barh. All rights reserved.</p>
+      <div class="footer-bottom__payments">
+        <span class="payment-icon">UPI</span>
+        <span class="payment-icon">Visa</span>
+        <span class="payment-icon">RuPay</span>
+        <span class="payment-icon">COD</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-sidebar__backdrop" onclick="closeCart()"></div>
+  <div class="cart-sidebar__panel">
+    <div class="cart-sidebar__header">
+      <h2 class="cart-sidebar__title">Shopping Cart <span id="cart-count">(0)</span></h2>
+      <button class="cart-sidebar__close" onclick="closeCart()">×</button>
+    </div>
+    <div class="cart-sidebar__items" id="cart-items"></div>
+    <div class="cart-sidebar__footer">
+      <div class="cart-totals">
+        <div class="cart-total-row"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+        <div class="cart-total-row"><span>Delivery</span><span id="cart-delivery">₹99</span></div>
+        <div class="cart-total-row cart-total-row--grand"><span>Total</span><span id="cart-total">₹0</span></div>
+      </div>
+      <div class="cart-sidebar__cta">
+        <a href="checkout.html" class="btn btn--primary btn--full" onclick="closeCart()">Proceed to Checkout</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+<!-- Scripts -->
+<script src="../js/data.js"></script>
+<script src="../js/components.js"></script>
+<script src="../js/contact.js"></script>
+</body>
+</html>

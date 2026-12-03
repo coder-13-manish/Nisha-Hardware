@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#1a2e5a">
+  <title>Product Details — Nisha Hardware</title>
+  <meta name="description" content="Quality hardware, pipes, fittings, and water pumps at Nisha Hardware. Genuine products, honest prices.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/homepage.css">
+  <link rel="stylesheet" href="../css/shop.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%231a2e5a'/><path d='M50 20 Q65 35 65 55 Q65 70 50 80 Q35 70 35 55 Q35 35 50 20Z' fill='%23f47b20'/></svg>">
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announce-bar">
+  <div class="container">
+    <div class="announce-bar__inner">
+      <div class="announce-bar__marquee-wrap">
+        <div class="announce-bar__marquee">
+          <span>Free delivery on orders above ₹999</span>
+          <span>100% Genuine Branded Hardware</span>
+          <span>Expert Technical Support & Advice</span>
+          <span>Free delivery on orders above ₹999</span>
+        </div>
+      </div>
+      <div class="announce-bar__links">
+        <a href="contact.html" class="announce-bar__link">Help & Contact</a>
+        <a href="shop.html?cat=water-pumps" class="announce-bar__link">Water Pumps</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header" id="site-header">
+  <div class="container">
+    <div class="header__inner">
+      <button class="header__menu-toggle" onclick="openMobileNav()" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <a href="../index.html" class="header__logo" aria-label="Nisha Hardware — Home">
+        <div class="header__logo-mark">
+          <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="1.5"><path d="M12 2 Q18 8 18 14 Q18 20 12 22 Q6 20 6 14 Q6 8 12 2Z"/><circle cx="12" cy="12" r="2" fill="rgba(244,123,32,0.8)" stroke="none"/></svg>
+        </div>
+        <div class="header__logo-text">
+          <span class="header__logo-name">Nisha <span>Hardware</span></span>
+          <span class="header__logo-tagline">Everything Your Home Needs</span>
+        </div>
+      </a>
+
+      <div class="header__search">
+        <form class="search-form" id="search-form" action="shop.html" method="get" autocomplete="off">
+          <input class="search-form__input" type="search" name="q" id="search-input" placeholder="Search pumps, pipes, faucets, fittings..." aria-label="Search catalog">
+          <button class="search-form__btn" type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+        </form>
+        <div class="search-autocomplete" id="search-autocomplete"></div>
+      </div>
+
+      <div class="header__actions">
+        <a href="account.html" class="header__action-btn" aria-label="My Account" title="My Account">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="wishlist.html" class="header__action-btn" aria-label="Wishlist" title="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="header__action-badge header__action-badge--wishlist" style="display:none">0</span>
+        </a>
+        <button class="header__action-btn" onclick="openCart()" aria-label="Shopping Cart" title="Shopping Cart">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__action-badge header__action-badge--cart" id="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Site Navigation -->
+<nav class="site-nav">
+  <div class="container">
+    <div class="site-nav__inner">
+      <a href="../index.html" class="site-nav__link">Home</a>
+      <a href="shop.html" class="site-nav__link">Shop All</a>
+      <a href="shop.html?cat=water-pumps" class="site-nav__link">Water Pumps</a>
+      <a href="shop.html?cat=pipes" class="site-nav__link">Pipes</a>
+      <a href="shop.html?cat=pipe-fittings" class="site-nav__link">Pipe Fittings</a>
+      <a href="shop.html?cat=bathroom-fittings" class="site-nav__link">Bathroom Fittings</a>
+      <a href="shop.html?cat=plumbing-hardware" class="site-nav__link">Plumbing & Hardware</a>
+      <a href="offers.html" class="site-nav__link site-nav__link--offers">🎁 Offers</a>
+      <a href="contact.html" class="site-nav__link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Breadcrumb -->
+<div class="container" style="margin-top:var(--space-4)">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="breadcrumb__item"><a href="../index.html">Home</a></div>
+    <span class="breadcrumb__sep">›</span>
+    <div class="breadcrumb__item"><a href="shop.html">Shop</a></div>
+    <span class="breadcrumb__sep">›</span>
+    <div class="breadcrumb__item"><a id="bc-category" href="shop.html">Category</a></div>
+    <span class="breadcrumb__sep">›</span>
+    <div class="breadcrumb__item breadcrumb__item--active" id="bc-product">Product</div>
+  </nav>
+</div>
+
+<!-- Main Product Content -->
+<main class="page-product" id="main-content">
+  <div class="container">
+
+    <!-- Loading State -->
+    <div id="product-loading" style="text-align:center;padding:var(--space-16) 0">
+      <p style="font-size:var(--fs-lg);color:var(--color-text-muted)">Loading product details...</p>
+    </div>
+
+    <!-- Not Found State -->
+    <div id="product-not-found" class="empty-state" style="display:none">
+      <div class="empty-state__icon">
+        <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--color-text-muted)" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <h2 class="empty-state__title">Product Not Found</h2>
+      <p class="empty-state__desc">The product you are looking for does not exist or may have been moved.</p>
+      <a href="shop.html" class="btn btn--primary">Browse All Products</a>
+    </div>
+
+    <!-- Product Detail Layout -->
+    <div id="product-content" class="product-detail" style="display:none">
+
+      <!-- Gallery Column -->
+      <div class="product-gallery">
+        <div class="product-gallery__main" id="product-main-media">
+          <!-- Filled by JS -->
+          <div class="product-gallery__badge-sale" id="product-badge-container"></div>
+        </div>
+
+        <div class="product-gallery__thumbs" id="product-thumbs">
+          <!-- Filled by JS if multiple images -->
+        </div>
+
+        <!-- Trust Features Strip -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3);margin-top:var(--space-6);padding:var(--space-4);background:var(--color-bg-alt);border-radius:var(--radius-lg);border:1px solid var(--color-border)">
+          <div style="display:flex;align-items:center;gap:var(--space-2);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--color-text-secondary)">
+            <svg viewBox="0 0 24 24" width="16" height="16" stroke="var(--color-success)" fill="none" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            100% Genuine Products
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-2);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--color-text-secondary)">
+            <svg viewBox="0 0 24 24" width="16" height="16" stroke="var(--color-primary)" fill="none" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            Fast & Safe Delivery
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-2);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--color-text-secondary)">
+            <svg viewBox="0 0 24 24" width="16" height="16" stroke="var(--color-accent)" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            7-Day Replacement
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-2);font-size:var(--fs-xs);font-weight:var(--fw-medium);color:var(--color-text-secondary)">
+            <svg viewBox="0 0 24 24" width="16" height="16" stroke="var(--color-info)" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            Direct Factory Rates
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Column -->
+      <div class="product-info">
+        <div class="product-info__brand" id="p-brand">BRAND</div>
+        <h1 class="product-info__name" id="p-name">Product Name</h1>
+
+        <div class="product-info__rating-row">
+          <div id="p-stars"></div>
+          <span class="product-info__review-count" id="p-review-link" onclick="scrollToReviews()">(0 Customer Reviews)</span>
+          <span class="product-info__model" id="p-model">SKU: NH-001</span>
+        </div>
+
+        <div class="product-info__pricing">
+          <div class="product-info__price" id="p-price">₹0</div>
+          <div class="product-info__price-row">
+            <span class="product-info__mrp" id="p-mrp">MRP: ₹0</span>
+            <span class="product-info__saving badge badge--success" id="p-saving">Save 0%</span>
+          </div>
+          <p class="product-info__tax-note">Inclusive of all taxes. Free delivery on orders above ₹999.</p>
+        </div>
+
+        <!-- Variants (if any) -->
+        <div class="product-variants" id="variants-container" style="display:none">
+          <div class="product-variants__label">
+            Select Option / Size: <span id="selected-variant-label"></span>
+          </div>
+          <div class="variant-options" id="variants-list"></div>
+        </div>
+
+        <!-- Stock Status -->
+        <div class="product-stock" id="p-stock-display">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+          <span id="p-stock-text">In Stock</span>
+        </div>
+
+        <!-- Quantity & Add to Cart -->
+        <div class="quantity-selector">
+          <span class="quantity-selector__label">Quantity:</span>
+          <div class="qty-control">
+            <button class="qty-control__btn" id="btn-qty-minus" aria-label="Decrease quantity">−</button>
+            <input class="qty-control__input" type="number" id="input-qty" value="1" min="1" max="99" aria-label="Product quantity">
+            <button class="qty-control__btn" id="btn-qty-plus" aria-label="Increase quantity">+</button>
+          </div>
+          <span id="min-qty-note" style="font-size:var(--fs-xs);color:var(--color-text-muted);display:none">Min order: 3 units</span>
+        </div>
+
+        <!-- CTA Action Buttons -->
+        <div class="product-cta">
+          <button class="btn btn--primary" id="btn-add-cart">
+            <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="18" height="18"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/><line x1="12" y1="13" x2="12" y2="19"/><line x1="9" y1="16" x2="15" y2="16"/></svg>
+            Add to Cart
+          </button>
+          <button class="btn btn--secondary" id="btn-buy-now">
+            Buy Now
+          </button>
+          <button class="btn btn--ghost" id="btn-toggle-wish" title="Add to Wishlist" aria-label="Add to Wishlist" style="width:48px;padding:0;display:flex;align-items:center;justify-content:center">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.75"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+
+        <!-- WhatsApp Quick Inquire -->
+        <a id="btn-whatsapp-inquire" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--outline-primary btn--full" style="display:flex;align-items:center;justify-content:center;gap:var(--space-2);margin-bottom:var(--space-6);color:#128c7e;border-color:#128c7e">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.9 0C5.335 0 .007 5.328 0 11.893c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.328 11.897-11.893 0-3.18-1.23-6.162-3.468-8.41A11.82 11.82 0 0 0 11.9 0z"/></svg>
+          Order / Inquire via WhatsApp
+        </a>
+
+        <!-- Pincode Delivery Checker -->
+        <div class="pincode-checker">
+          <div class="pincode-checker__title">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Check Delivery Speed & Availability
+          </div>
+          <div class="pincode-form">
+            <input type="text" id="pincode-input" placeholder="Enter 6-digit PIN Code (e.g. 803221)" maxlength="6" aria-label="PIN code">
+            <button class="btn btn--primary btn--sm" id="btn-check-pin">Check</button>
+          </div>
+          <div class="pincode-result" id="pincode-result"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Specifications, Description & Reviews Tabs -->
+    <div class="product-specs" id="product-tabs-section" style="display:none">
+      <div class="product-tabs-nav" role="tablist">
+        <button class="product-tab is-active" data-tab="desc" role="tab" aria-selected="true">Overview & Description</button>
+        <button class="product-tab" data-tab="specs" role="tab" aria-selected="false">Technical Specifications</button>
+        <button class="product-tab" data-tab="shipping" role="tab" aria-selected="false">Delivery & Warranty</button>
+        <button class="product-tab" data-tab="reviews" role="tab" aria-selected="false">Customer Reviews (<span id="tab-review-count">0</span>)</button>
+      </div>
+
+      <!-- Description Panel -->
+      <div class="product-tab-panel is-active" id="panel-desc" role="tabpanel">
+        <div style="background:var(--color-white);padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border);line-height:var(--lh-relaxed)">
+          <h3 style="margin-bottom:var(--space-3);color:var(--color-primary);font-size:var(--fs-lg)">Product Overview</h3>
+          <p id="p-desc-text" style="color:var(--color-text-secondary);margin-bottom:var(--space-4)"></p>
+          <div style="background:var(--color-bg);padding:var(--space-4) var(--space-5);border-radius:var(--radius-lg);border-left:4px solid var(--color-accent)">
+            <strong style="color:var(--color-primary)">Why Buy From Nisha Hardware:</strong>
+            <p style="font-size:var(--fs-sm);color:var(--color-text-secondary);margin-top:4px">We source all products directly from certified manufacturers. Guaranteed authentic materials, standard gauge thickness, and tested performance before dispatch.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Specs Panel -->
+      <div class="product-tab-panel" id="panel-specs" role="tabpanel">
+        <div style="background:var(--color-white);padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border)">
+          <h3 style="margin-bottom:var(--space-4);color:var(--color-primary);font-size:var(--fs-lg)">Technical Specifications</h3>
+          <table class="specs-table" id="specs-table-body">
+            <!-- Filled by JS -->
+          </table>
+        </div>
+      </div>
+
+      <!-- Shipping Panel -->
+      <div class="product-tab-panel" id="panel-shipping" role="tabpanel">
+        <div style="background:var(--color-white);padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border);line-height:var(--lh-relaxed)">
+          <h3 style="margin-bottom:var(--space-3);color:var(--color-primary);font-size:var(--fs-lg)">Shipping & Delivery Information</h3>
+          <ul style="padding-left:var(--space-5);color:var(--color-text-secondary);margin-bottom:var(--space-6)">
+            <li style="margin-bottom:8px"><strong>Free Delivery:</strong> On all orders above ₹999 across supported pin codes.</li>
+            <li style="margin-bottom:8px"><strong>Standard Delivery:</strong> ₹99 delivery fee applies on orders below ₹999.</li>
+            <li style="margin-bottom:8px"><strong>Dispatch Timeline:</strong> Orders placed before 3:00 PM are dispatched on the same business day.</li>
+            <li style="margin-bottom:8px"><strong>Local Store Pickup:</strong> Available for local customers in Barh at our Raili English Chowk (803221) store.</li>
+          </ul>
+
+          <h3 style="margin-bottom:var(--space-3);color:var(--color-primary);font-size:var(--fs-lg)">Warranty & Guarantee</h3>
+          <p style="color:var(--color-text-secondary);margin-bottom:var(--space-4)">All pumps and electrical motors are covered under manufacturer warranty against manufacturing defects. For claims, present the digital tax invoice provided upon order confirmation.</p>
+        </div>
+      </div>
+
+      <!-- Reviews Panel -->
+      <div class="product-tab-panel" id="panel-reviews" role="tabpanel">
+        <div style="background:var(--color-white);padding:var(--space-6);border-radius:var(--radius-xl);border:1px solid var(--color-border)">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--space-4);margin-bottom:var(--space-6);padding-bottom:var(--space-4);border-bottom:1px solid var(--color-border)">
+            <div>
+              <h3 style="color:var(--color-primary);font-size:var(--fs-lg)">Customer Feedback & Ratings</h3>
+              <p style="font-size:var(--fs-sm);color:var(--color-text-muted)">Verified buyers who purchased this item</p>
+            </div>
+            <button class="btn btn--outline-primary btn--sm" onclick="openReviewModal()">Write a Review</button>
+          </div>
+
+          <div id="reviews-list-container">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <section class="related-products" id="related-section" style="display:none">
+      <h2 style="font-family:var(--font-display);font-size:var(--fs-xl);font-weight:var(--fw-bold);color:var(--color-primary);margin-bottom:var(--space-6)">Related Products in this Category</h2>
+      <div class="products-grid" id="related-products-grid">
+        <!-- Filled by JS -->
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- Review Modal -->
+<div id="review-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:1000;align-items:center;justify-content:center;padding:var(--space-4)">
+  <div style="background:white;border-radius:var(--radius-2xl);padding:var(--space-8);max-width:500px;width:100%;box-shadow:var(--shadow-2xl);position:relative">
+    <button onclick="closeReviewModal()" style="position:absolute;top:var(--space-4);right:var(--space-4);background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--color-text-muted)">×</button>
+    <h3 style="font-size:var(--fs-xl);font-weight:var(--fw-bold);color:var(--color-primary);margin-bottom:var(--space-2)">Write a Review</h3>
+    <p style="font-size:var(--fs-sm);color:var(--color-text-muted);margin-bottom:var(--space-5)">Share your experience with this product.</p>
+
+    <form id="review-form" style="display:flex;flex-direction:column;gap:var(--space-4)">
+      <div>
+        <label style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-text-primary);display:block;margin-bottom:4px">Your Rating</label>
+        <select id="review-rating" style="width:100%;padding:0.6rem;border:1.5px solid var(--color-border);border-radius:var(--radius-md);outline:none">
+          <option value="5">★★★★★ (5 Stars - Excellent)</option>
+          <option value="4">★★★★☆ (4 Stars - Good)</option>
+          <option value="3">★★★☆☆ (3 Stars - Average)</option>
+          <option value="2">★★☆☆☆ (2 Stars - Below Average)</option>
+          <option value="1">★☆☆☆☆ (1 Star - Poor)</option>
+        </select>
+      </div>
+
+      <div>
+        <label style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-text-primary);display:block;margin-bottom:4px">Your Name</label>
+        <input type="text" id="review-author" required placeholder="e.g. Ramesh Kumar" style="width:100%;padding:0.6rem;border:1.5px solid var(--color-border);border-radius:var(--radius-md);outline:none">
+      </div>
+
+      <div>
+        <label style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-text-primary);display:block;margin-bottom:4px">Review Title</label>
+        <input type="text" id="review-title" required placeholder="e.g. Excellent build quality" style="width:100%;padding:0.6rem;border:1.5px solid var(--color-border);border-radius:var(--radius-md);outline:none">
+      </div>
+
+      <div>
+        <label style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-text-primary);display:block;margin-bottom:4px">Review Details</label>
+        <textarea id="review-comment" required rows="4" placeholder="Tell other customers about performance, installation, or quality..." style="width:100%;padding:0.6rem;border:1.5px solid var(--color-border);border-radius:var(--radius-md);outline:none"></textarea>
+      </div>
+
+      <div style="display:flex;gap:var(--space-3);margin-top:var(--space-2)">
+        <button type="submit" class="btn btn--primary" style="flex:1">Submit Review</button>
+        <button type="button" class="btn btn--ghost" onclick="closeReviewModal()">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Site Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="header__logo" style="text-decoration:none">
+          <div class="header__logo-mark">
+            <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="1.5"><path d="M12 2 Q18 8 18 14 Q18 20 12 22 Q6 20 6 14 Q6 8 12 2Z"/><circle cx="12" cy="12" r="2" fill="rgba(244,123,32,0.8)" stroke="none"/></svg>
+          </div>
+          <div class="header__logo-text">
+            <span class="header__logo-name">Nisha <span style="color:var(--color-accent)">Hardware</span></span>
+          </div>
+        </a>
+        <p class="footer-brand__tagline">Your trusted partner for water pumps, pipes, fittings, and hardware supplies. Quality products, honest prices.</p>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Quick Links</h3>
+        <a href="../index.html" class="footer-col__link">Home</a>
+        <a href="shop.html" class="footer-col__link">Shop All Products</a>
+        <a href="shop.html?cat=water-pumps" class="footer-col__link">Water Pumps</a>
+        <a href="shop.html?cat=pipes" class="footer-col__link">Pipes</a>
+        <a href="shop.html?cat=bathroom-fittings" class="footer-col__link">Bathroom Fittings</a>
+        <a href="offers.html" class="footer-col__link">Offers & Deals</a>
+        <a href="contact.html" class="footer-col__link">Contact Us</a>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Customer Service</h3>
+        <a href="account.html" class="footer-col__link">My Account</a>
+        <a href="account.html?tab=orders" class="footer-col__link">Track My Order</a>
+        <a href="policies.html#returns" class="footer-col__link">Returns & Exchanges</a>
+        <a href="policies.html#warranty" class="footer-col__link">Warranty Information</a>
+        <a href="policies.html#shipping" class="footer-col__link">Delivery Policy</a>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Store Info</h3>
+        <p style="font-size:var(--fs-sm);color:rgba(255,255,255,0.7);line-height:var(--lh-relaxed)" id="footer-store-address">Raili English Chowk, 803221, Barh, Bihar</p>
+        <p style="font-size:var(--fs-sm);color:rgba(255,255,255,0.7);margin-top:var(--space-2)" id="footer-store-phone">Phone: +91 76670 88102</p>
+        <p style="font-size:var(--fs-sm);color:rgba(255,255,255,0.7);margin-top:var(--space-1)" id="footer-store-email">Email: manish.kumar001aa@gmail.com</p>
+        <p style="font-size:var(--fs-xs);color:rgba(255,255,255,0.5);margin-top:var(--space-2)" id="footer-store-hours">Mon – Sat: 8:30 AM – 8:30 PM</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-bottom__copy">© 2026 Nisha Hardware, Raili English Chowk, 803221, Barh. All rights reserved.</p>
+      <div class="footer-bottom__payments">
+        <span class="payment-icon">UPI</span>
+        <span class="payment-icon">Visa</span>
+        <span class="payment-icon">RuPay</span>
+        <span class="payment-icon">COD</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar" role="dialog" aria-label="Shopping Cart" aria-modal="true">
+  <div class="cart-sidebar__backdrop" onclick="closeCart()"></div>
+  <div class="cart-sidebar__panel">
+    <div class="cart-sidebar__header">
+      <h2 class="cart-sidebar__title">Shopping Cart <span id="cart-count" style="font-size:var(--fs-sm);font-weight:400;color:var(--color-text-muted)">(0)</span></h2>
+      <button class="cart-sidebar__close" onclick="closeCart()" aria-label="Close cart">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linecap="round" width="18" height="18"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="cart-sidebar__items" id="cart-items"></div>
+    <div class="cart-sidebar__footer">
+      <div class="cart-totals">
+        <div class="cart-total-row"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+        <div class="cart-total-row"><span>Delivery</span><span id="cart-delivery">₹99</span></div>
+        <div class="cart-total-row cart-total-row--grand"><span>Total</span><span id="cart-total">₹0</span></div>
+      </div>
+      <div class="cart-sidebar__cta">
+        <a href="checkout.html" class="btn btn--primary btn--full" onclick="closeCart()">Proceed to Checkout</a>
+        <button class="btn btn--ghost btn--full btn--sm" onclick="closeCart()">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Cart Bar -->
+<div class="mobile-cart-bar" id="mobile-cart-bar">
+  <div class="mobile-cart-bar__inner">
+    <div class="mobile-cart-bar__info">
+      <div class="mobile-cart-bar__count">0 items</div>
+      <div class="mobile-cart-bar__total">₹0</div>
+    </div>
+    <button class="btn btn--primary" onclick="openCart()">View Cart</button>
+    <a href="checkout.html" class="btn btn--primary" style="background:var(--color-accent);border-color:var(--color-accent)">Checkout</a>
+  </div>
+</div>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav__backdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav__panel">
+    <div class="mobile-nav__header">
+      <span class="mobile-nav__logo-text">Nisha <span>Hardware</span></span>
+      <button class="mobile-nav__close" onclick="closeMobileNav()">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linecap="round" width="18" height="18"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-nav__links">
+      <a href="../index.html" class="mobile-nav__link">🏠 Home</a>
+      <a href="shop.html" class="mobile-nav__link">🛍️ Shop All</a>
+      <a href="shop.html?cat=water-pumps" class="mobile-nav__link">💧 Water Pumps</a>
+      <a href="shop.html?cat=pipes" class="mobile-nav__link">🔧 Pipes & Fittings</a>
+      <a href="shop.html?cat=bathroom-fittings" class="mobile-nav__link">🚿 Bathroom Fittings</a>
+      <a href="shop.html?cat=plumbing-hardware" class="mobile-nav__link">🔩 Plumbing & Hardware</a>
+      <a href="offers.html" class="mobile-nav__link mobile-nav__link--offers">🎁 Offers</a>
+      <a href="contact.html" class="mobile-nav__link">📞 Contact Us</a>
+    </div>
+    <div class="mobile-nav__footer"></div>
+  </div>
+</div>
+
+<div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+<!-- Scripts -->
+<script src="../js/data.js"></script>
+<script src="../js/components.js"></script>
+<script src="../js/product.js"></script>
+</body>
+</html>

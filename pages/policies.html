@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#1a2e5a">
+  <title>Customer Policies & Terms — Nisha Hardware</title>
+  <meta name="description" content="Read Nisha Hardware customer policies including shipping, 7-day replacement, warranty terms, and privacy policy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/homepage.css">
+  <link rel="stylesheet" href="../css/shop.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%231a2e5a'/><path d='M50 20 Q65 35 65 55 Q65 70 50 80 Q35 70 35 55 Q35 35 50 20Z' fill='%23f47b20'/></svg>">
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header" id="site-header">
+  <div class="container">
+    <div class="header__inner">
+      <button class="header__menu-toggle" onclick="openMobileNav()" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <a href="../index.html" class="header__logo" aria-label="Nisha Hardware — Home">
+        <div class="header__logo-mark">
+          <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="1.5"><path d="M12 2 Q18 8 18 14 Q18 20 12 22 Q6 20 6 14 Q6 8 12 2Z"/><circle cx="12" cy="12" r="2" fill="rgba(244,123,32,0.8)" stroke="none"/></svg>
+        </div>
+        <div class="header__logo-text">
+          <span class="header__logo-name">Nisha <span>Hardware</span></span>
+          <span class="header__logo-tagline">Everything Your Home Needs</span>
+        </div>
+      </a>
+
+      <div class="header__search">
+        <form class="search-form" id="search-form" action="shop.html" method="get" autocomplete="off">
+          <input class="search-form__input" type="search" name="q" id="search-input" placeholder="Search pumps, pipes, fittings..." aria-label="Search catalog">
+          <button class="search-form__btn" type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+        </form>
+        <div class="search-autocomplete" id="search-autocomplete"></div>
+      </div>
+
+      <div class="header__actions">
+        <a href="account.html" class="header__action-btn" aria-label="My Account" title="My Account">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="wishlist.html" class="header__action-btn" aria-label="Wishlist" title="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </a>
+        <button class="header__action-btn" onclick="openCart()" aria-label="Shopping Cart">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__action-badge header__action-badge--cart" id="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Site Navigation -->
+<nav class="site-nav">
+  <div class="container">
+    <div class="site-nav__inner">
+      <a href="../index.html" class="site-nav__link">Home</a>
+      <a href="shop.html" class="site-nav__link">Shop All</a>
+      <a href="shop.html?cat=water-pumps" class="site-nav__link">Water Pumps</a>
+      <a href="shop.html?cat=pipes" class="site-nav__link">Pipes</a>
+      <a href="shop.html?cat=pipe-fittings" class="site-nav__link">Pipe Fittings</a>
+      <a href="shop.html?cat=bathroom-fittings" class="site-nav__link">Bathroom Fittings</a>
+      <a href="offers.html" class="site-nav__link site-nav__link--offers">🎁 Offers</a>
+      <a href="contact.html" class="site-nav__link">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header Banner -->
+<div class="page-banner">
+  <div class="container">
+    <h1 class="page-banner__title">Store Policies & Customer Protection</h1>
+    <p class="page-banner__sub">Our clear commitments regarding delivery, returns, warranties, and privacy.</p>
+  </div>
+</div>
+
+<!-- Main Policies Content -->
+<main style="padding:var(--space-10) 0 var(--space-20)">
+  <div class="container" style="max-width:880px">
+
+    <!-- Policy 1: Shipping -->
+    <section id="shipping" style="background:white;padding:var(--space-8);border-radius:var(--radius-xl);border:1px solid var(--color-border);margin-bottom:var(--space-6)">
+      <h2 style="font-family:var(--font-display);font-size:var(--fs-xl);color:var(--color-primary);margin-bottom:var(--space-3);display:flex;align-items:center;gap:var(--space-2)">
+        <svg viewBox="0 0 24 24" width="22" height="22" stroke="var(--color-accent)" fill="none" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        Shipping & Delivery Policy
+      </h2>
+      <div style="font-size:var(--fs-sm);color:var(--color-text-secondary);line-height:var(--lh-relaxed)">
+        <p style="margin-bottom:var(--space-3)"><strong>Free Delivery:</strong> All orders with a subtotal of ₹999 or more qualify for free delivery across our service pin codes in Barh, Patna &amp; surrounding Bihar.</p>
+        <p style="margin-bottom:var(--space-3)"><strong>Standard Delivery Charge:</strong> A flat ₹99 fee applies for orders below ₹999 to cover packing and fuel handling.</p>
+        <p style="margin-bottom:var(--space-3)"><strong>Estimated Delivery Time:</strong> Within Barh &amp; Raili English Chowk area (803221): same-day or 1–2 business days. Across Patna district &amp; Bihar: 2 to 4 business days. Heavy pipes and agricultural coils are transported safely via dedicated open-deck trucks.</p>
+        <p><strong>Tracking:</strong> Once your package is dispatched, an automated tracking number is generated and visible in your customer account dashboard.</p>
+      </div>
+    </section>
+
+    <!-- Policy 2: Returns -->
+    <section id="returns" style="background:white;padding:var(--space-8);border-radius:var(--radius-xl);border:1px solid var(--color-border);margin-bottom:var(--space-6)">
+      <h2 style="font-family:var(--font-display);font-size:var(--fs-xl);color:var(--color-primary);margin-bottom:var(--space-3);display:flex;align-items:center;gap:var(--space-2)">
+        <svg viewBox="0 0 24 24" width="22" height="22" stroke="var(--color-accent)" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Returns & 7-Day Replacement Policy
+      </h2>
+      <div style="font-size:var(--fs-sm);color:var(--color-text-secondary);line-height:var(--lh-relaxed)">
+        <p style="margin-bottom:var(--space-3)">We want you to have complete peace of mind when ordering plumbing fittings and hardware.</p>
+        <ul style="padding-left:var(--space-5);margin-bottom:var(--space-3)">
+          <li style="margin-bottom:6px"><strong>Damaged in Transit:</strong> If any pipe, brass tap, or pump motor arrives physically damaged, notify us within 48 hours for immediate doorstep replacement at zero charge.</li>
+          <li style="margin-bottom:6px"><strong>Wrong Size / Fitting Issue:</strong> If you accidentally ordered the wrong diameter or thread size, we accept uninstalled, unglued items for exchange within 7 days.</li>
+          <li style="margin-bottom:6px"><strong>Pipes:</strong> Pre-cut or glued pipes cannot be returned once solvent weld cement is applied.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Policy 3: Warranty -->
+    <section id="warranty" style="background:white;padding:var(--space-8);border-radius:var(--radius-xl);border:1px solid var(--color-border);margin-bottom:var(--space-6)">
+      <h2 style="font-family:var(--font-display);font-size:var(--fs-xl);color:var(--color-primary);margin-bottom:var(--space-3);display:flex;align-items:center;gap:var(--space-2)">
+        <svg viewBox="0 0 24 24" width="22" height="22" stroke="var(--color-accent)" fill="none" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Manufacturer Warranty & Claims
+      </h2>
+      <div style="font-size:var(--fs-sm);color:var(--color-text-secondary);line-height:var(--lh-relaxed)">
+        <p style="margin-bottom:var(--space-3)">All domestic pumps, submersible motors, booster pumps, and quarter-turn brass faucets carry official manufacturer warranties ranging from 1 to 7 years.</p>
+        <p style="margin-bottom:var(--space-3)"><strong>Claim Process:</strong> Keep your digital tax invoice from your Nisha Hardware order. In the rare event of motor coil burnout or mechanical defect within the warranty period, bring the unit or contact our support team to route you to authorized company service centers.</p>
+      </div>
+    </section>
+
+    <!-- Policy 4: Privacy -->
+    <section id="privacy" style="background:white;padding:var(--space-8);border-radius:var(--radius-xl);border:1px solid var(--color-border);margin-bottom:var(--space-6)">
+      <h2 style="font-family:var(--font-display);font-size:var(--fs-xl);color:var(--color-primary);margin-bottom:var(--space-3);display:flex;align-items:center;gap:var(--space-2)">
+        <svg viewBox="0 0 24 24" width="22" height="22" stroke="var(--color-accent)" fill="none" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        Privacy & Data Protection Policy
+      </h2>
+      <div style="font-size:var(--fs-sm);color:var(--color-text-secondary);line-height:var(--lh-relaxed)">
+        <p style="margin-bottom:var(--space-3)">Nisha Hardware respects your privacy. We collect your name, phone number, and delivery address solely for processing your orders, providing dispatch updates, and issuing GST-compliant tax invoices.</p>
+        <p>We do not sell, rent, or trade customer contact numbers or personal information to third-party telemarketers.</p>
+      </div>
+    </section>
+
+    <!-- Policy 5: Terms -->
+    <section id="terms" style="background:white;padding:var(--space-8);border-radius:var(--radius-xl);border:1px solid var(--color-border)">
+      <h2 style="font-family:var(--font-display);font-size:var(--fs-xl);color:var(--color-primary);margin-bottom:var(--space-3);display:flex;align-items:center;gap:var(--space-2)">
+        <svg viewBox="0 0 24 24" width="22" height="22" stroke="var(--color-accent)" fill="none" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        Terms of Service
+      </h2>
+      <div style="font-size:var(--fs-sm);color:var(--color-text-secondary);line-height:var(--lh-relaxed)">
+        <p style="margin-bottom:var(--space-3)">By using our website or placing orders with Nisha Hardware, you agree that prices listed are in Indian Rupees (INR) and inclusive of applicable GST taxes. We strive to ensure all specifications and inventory counts are accurate; in the case of inadvertent technical errors, our team reserves the right to contact you for confirmation before dispatch.</p>
+        <p>All disputes are subject to the exclusive jurisdiction of the courts in Barh / Patna, Bihar, India.</p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- Site Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding:var(--space-8) 0;border-top:none">
+      <p class="footer-bottom__copy">© 2026 Nisha Hardware, Raili English Chowk, 803221, Barh. All rights reserved.</p>
+      <div class="footer-bottom__payments">
+        <span class="payment-icon">UPI</span>
+        <span class="payment-icon">Visa</span>
+        <span class="payment-icon">RuPay</span>
+        <span class="payment-icon">COD</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-sidebar__backdrop" onclick="closeCart()"></div>
+  <div class="cart-sidebar__panel">
+    <div class="cart-sidebar__header">
+      <h2 class="cart-sidebar__title">Shopping Cart <span id="cart-count">(0)</span></h2>
+      <button class="cart-sidebar__close" onclick="closeCart()">×</button>
+    </div>
+    <div class="cart-sidebar__items" id="cart-items"></div>
+    <div class="cart-sidebar__footer">
+      <div class="cart-totals">
+        <div class="cart-total-row"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+        <div class="cart-total-row"><span>Delivery</span><span id="cart-delivery">₹99</span></div>
+        <div class="cart-total-row cart-total-row--grand"><span>Total</span><span id="cart-total">₹0</span></div>
+      </div>
+      <div class="cart-sidebar__cta">
+        <a href="checkout.html" class="btn btn--primary btn--full" onclick="closeCart()">Proceed to Checkout</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+<!-- Scripts -->
+<script src="../js/data.js"></script>
+<script src="../js/components.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { Cart } = window.NH;
+  const { renderCartSidebar, initSearch } = window.NH_UI;
+  renderCartSidebar();
+  Cart.subscribe(() => renderCartSidebar());
+  initSearch(document.getElementById('search-input'), document.getElementById('search-autocomplete'));
+  document.getElementById('search-form')?.addEventListener('submit', e => {
+    e.preventDefault();
+    const q = document.getElementById('search-input')?.value.trim();
+    if (q) window.location.href = `shop.html?q=${encodeURIComponent(q)}`;
+  });
+});
+</script>
+</body>
+</html>

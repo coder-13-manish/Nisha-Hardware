@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#1a2e5a">
+  <title>Checkout — Nisha Hardware</title>
+  <meta name="description" content="Secure checkout for your hardware, pipes, and water pump orders at Nisha Hardware.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="../css/homepage.css">
+  <link rel="stylesheet" href="../css/shop.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%231a2e5a'/><path d='M50 20 Q65 35 65 55 Q65 70 50 80 Q35 70 35 55 Q35 35 50 20Z' fill='%23f47b20'/></svg>">
+</head>
+<body style="background:var(--color-bg)">
+
+<!-- Top Minimal Checkout Header -->
+<header style="background:var(--color-primary);padding:var(--space-4) 0;border-bottom:3px solid var(--color-accent)">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between">
+    <a href="../index.html" class="header__logo" style="text-decoration:none">
+      <div class="header__logo-mark">
+        <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="1.5"><path d="M12 2 Q18 8 18 14 Q18 20 12 22 Q6 20 6 14 Q6 8 12 2Z"/><circle cx="12" cy="12" r="2" fill="rgba(244,123,32,0.8)" stroke="none"/></svg>
+      </div>
+      <div class="header__logo-text">
+        <span class="header__logo-name">Nisha <span style="color:var(--color-accent)">Hardware</span></span>
+        <span class="header__logo-tagline" style="color:rgba(255,255,255,0.7)">Secure Checkout</span>
+      </div>
+    </a>
+
+    <div style="display:flex;align-items:center;gap:var(--space-4);color:var(--color-white);font-size:var(--fs-xs)">
+      <div style="display:flex;align-items:center;gap:6px">
+        <svg viewBox="0 0 24 24" width="16" height="16" stroke="var(--color-success)" fill="none" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        <span>256-Bit SSL Encrypted</span>
+      </div>
+      <a href="shop.html" style="color:rgba(255,255,255,0.8);text-decoration:underline">Back to Shop</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-checkout">
+  <div class="container">
+
+    <!-- Empty Cart Notice -->
+    <div id="checkout-empty-cart" class="empty-state" style="display:none;background:var(--color-white);border-radius:var(--radius-xl);border:1px solid var(--color-border);margin:var(--space-8) 0">
+      <div class="empty-state__icon">
+        <svg viewBox="0 0 24 24" width="56" height="56" stroke="var(--color-text-muted)" fill="none" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      </div>
+      <h2 class="empty-state__title">Your shopping cart is empty</h2>
+      <p class="empty-state__desc">You have no items in your cart to checkout. Browse our wide range of water pumps, pipes, and fittings.</p>
+      <a href="shop.html" class="btn btn--primary">Browse Catalog</a>
+    </div>
+
+    <!-- Active Checkout Flow -->
+    <div id="checkout-main-content">
+
+      <!-- Steps Indicator -->
+      <div class="checkout-steps">
+        <div class="checkout-step is-active" id="step-nav-1">
+          <div class="checkout-step__num">1</div>
+          <div class="checkout-step__label">Delivery Address</div>
+        </div>
+        <div class="checkout-step" id="step-nav-2">
+          <div class="checkout-step__num">2</div>
+          <div class="checkout-step__label">Payment Method</div>
+        </div>
+        <div class="checkout-step" id="step-nav-3">
+          <div class="checkout-step__num">3</div>
+          <div class="checkout-step__label">Order Confirmed</div>
+        </div>
+      </div>
+
+      <!-- Main Layout -->
+      <div class="checkout-layout">
+
+        <!-- Form Column -->
+        <div class="checkout-forms">
+
+          <!-- Delivery Address Card -->
+          <div class="checkout-form-card" id="card-delivery-address">
+            <div class="checkout-form-card__header">
+              <h2 class="checkout-form-card__title">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                1. Delivery & Contact Details
+              </h2>
+              <span style="font-size:var(--fs-xs);color:var(--color-text-muted)">Step 1 of 2</span>
+            </div>
+
+            <form id="checkout-address-form" class="checkout-form-card__body">
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label class="form-label" for="cust-name">Full Name *</label>
+                  <input class="form-input" type="text" id="cust-name" required placeholder="e.g. Ramesh Kumar">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cust-phone">Mobile Phone Number *</label>
+                  <input class="form-input" type="tel" id="cust-phone" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="cust-email">Email Address (for Digital Tax Invoice) *</label>
+                <input class="form-input" type="email" id="cust-email" required placeholder="e.g. ramesh.kumar@example.com">
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="cust-street">Flat / House No., Building, Street Address *</label>
+                <input class="form-input" type="text" id="cust-street" required placeholder="e.g. Flat 302, Royal Residency, Station Road">
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label class="form-label" for="cust-landmark">Nearby Landmark (Optional)</label>
+                  <input class="form-input" type="text" id="cust-landmark" placeholder="e.g. Near City Hospital">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cust-pincode">PIN Code *</label>
+                  <input class="form-input" type="text" id="cust-pincode" required pattern="[0-9]{6}" maxlength="6" placeholder="e.g. 803221">
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label class="form-label" for="cust-city">City / District *</label>
+                  <input class="form-input" type="text" id="cust-city" required value="Barh">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cust-state">State *</label>
+                  <select class="form-input" id="cust-state" required>
+                    <option value="Bihar" selected>Bihar</option>
+                    <option value="Jharkhand">Jharkhand</option>
+                    <option value="Uttar Pradesh">Uttar Pradesh</option>
+                    <option value="West Bengal">West Bengal</option>
+                    <option value="Delhi">Delhi / NCR</option>
+                    <option value="Rajasthan">Rajasthan</option>
+                    <option value="Maharashtra">Maharashtra</option>
+                    <option value="Gujarat">Gujarat</option>
+                    <option value="Other">Other State</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="cust-notes">Delivery Instructions / Contractor Notes (Optional)</label>
+                <textarea class="form-input" id="cust-notes" rows="2" placeholder="e.g. Call before delivery, deliver after 2 PM"></textarea>
+              </div>
+
+              <label class="filter-checkbox" style="font-size:var(--fs-xs)">
+                <input type="checkbox" id="save-address-check" checked>
+                Save this address in my account profile for future orders
+              </label>
+            </form>
+          </div>
+
+          <!-- Payment Method Card -->
+          <div class="checkout-form-card" id="card-payment-method">
+            <div class="checkout-form-card__header">
+              <h2 class="checkout-form-card__title">
+                <svg viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                2. Select Payment Method
+              </h2>
+              <span style="font-size:var(--fs-xs);color:var(--color-text-muted)">Step 2 of 2</span>
+            </div>
+
+            <div class="checkout-form-card__body">
+              <div class="payment-methods">
+
+                <!-- Cash on Delivery -->
+                <label class="payment-method is-selected" id="pm-cod">
+                  <div class="payment-method__radio"></div>
+                  <div class="payment-method__icon">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+                  </div>
+                  <div class="payment-method__info">
+                    <div class="payment-method__title">Cash on Delivery (COD)</div>
+                    <div class="payment-method__desc">Pay cash or scan QR via GPay / PhonePe when the delivery arrives at your doorstep.</div>
+                  </div>
+                </label>
+
+                <!-- UPI -->
+                <label class="payment-method" id="pm-upi">
+                  <div class="payment-method__radio"></div>
+                  <div class="payment-method__icon" style="background:#eef2ff;color:#4f46e5">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  </div>
+                  <div class="payment-method__info">
+                    <div class="payment-method__title">Instant UPI (Google Pay / PhonePe / Paytm / BHIM)</div>
+                    <div class="payment-method__desc">Zero surcharge. Instant verification and priority dispatch.</div>
+                    <div id="upi-details" style="display:none;margin-top:var(--space-3);padding:var(--space-3);background:var(--color-bg);border-radius:var(--radius-md)">
+                      <label style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);display:block;margin-bottom:4px">Enter UPI ID (VPA)</label>
+                      <input class="form-input" type="text" id="upi-vpa" placeholder="username@okhdfcbank or 9876543210@paytm" style="font-size:var(--fs-xs)">
+                    </div>
+                  </div>
+                </label>
+
+                <!-- Debit/Credit Card -->
+                <label class="payment-method" id="pm-card">
+                  <div class="payment-method__radio"></div>
+                  <div class="payment-method__icon" style="background:#ecfdf5;color:#059669">
+                    <svg viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                  </div>
+                  <div class="payment-method__info">
+                    <div class="payment-method__title">Debit / Credit Card / RuPay / NetBanking</div>
+                    <div class="payment-method__desc">Visa, MasterCard, RuPay, Maestro & Net Banking through 50+ major banks.</div>
+                  </div>
+                </label>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Sticky Order Summary Sidebar -->
+        <aside class="order-summary-card">
+          <div class="order-summary-card__header">
+            <h2 class="order-summary-card__title">Order Summary (<span id="summary-item-count">0</span>)</h2>
+          </div>
+
+          <!-- Items list -->
+          <div class="order-summary-items" id="summary-items-list">
+            <!-- Rendered by JS -->
+          </div>
+
+          <!-- Coupon code section -->
+          <div style="padding:var(--space-4) var(--space-6);border-bottom:1px solid var(--color-border);background:var(--color-bg-alt)">
+            <p style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-primary);margin-bottom:6px">Have a Coupon Code?</p>
+            <div class="coupon-form" style="margin-bottom:4px">
+              <input type="text" id="coupon-input" placeholder="e.g. NISHA10, FIRST50" aria-label="Coupon code" style="text-transform:uppercase">
+              <button class="btn btn--secondary btn--sm" id="btn-apply-coupon">Apply</button>
+            </div>
+            <div id="coupon-message" style="font-size:var(--fs-xs);margin-top:4px"></div>
+          </div>
+
+          <!-- Totals -->
+          <div class="order-summary-totals">
+            <div class="total-line">
+              <span>Items Subtotal</span>
+              <span id="summary-subtotal">₹0</span>
+            </div>
+            <div class="total-line" id="summary-discount-row" style="display:none;color:var(--color-success)">
+              <span>Coupon Discount (<span id="summary-coupon-code"></span>)</span>
+              <span id="summary-discount">-₹0</span>
+            </div>
+            <div class="total-line">
+              <span>Delivery Charges</span>
+              <span id="summary-delivery">₹99</span>
+            </div>
+            <div class="total-line total-line--grand">
+              <span>Grand Total</span>
+              <span id="summary-total">₹0</span>
+            </div>
+            <p style="font-size:var(--fs-xs);color:var(--color-text-muted);text-align:right">Includes all GST & Taxes</p>
+          </div>
+
+          <!-- Place Order Button -->
+          <div class="order-summary-card__footer">
+            <button class="btn btn--primary btn--full btn--lg" id="btn-place-order" style="font-size:var(--fs-base)">
+              Place Order Now →
+            </button>
+            <p style="text-align:center;font-size:var(--fs-xs);color:var(--color-text-muted);margin-top:var(--space-3)">
+              🔒 Safe & Secure 256-bit checkout guaranteed
+            </p>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+
+    <!-- Order Placed Success Confirmation Screen -->
+    <div id="order-success-screen" style="display:none;max-width:680px;margin:var(--space-8) auto;background:white;border-radius:var(--radius-2xl);padding:var(--space-10);box-shadow:var(--shadow-xl);border:1px solid var(--color-border);text-align:center">
+      <div style="width:72px;height:72px;background:var(--color-success-bg);color:var(--color-success);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto var(--space-4)">
+        <svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+
+      <h1 style="font-family:var(--font-display);font-size:var(--fs-2xl);color:var(--color-primary);margin-bottom:var(--space-2)">Order Successfully Placed!</h1>
+      <p style="color:var(--color-text-secondary);font-size:var(--fs-sm);margin-bottom:var(--space-6)">Thank you for shopping with Nisha Hardware. We have received your order and are preparing it for dispatch.</p>
+
+      <div style="background:var(--color-bg);padding:var(--space-5);border-radius:var(--radius-xl);text-align:left;margin-bottom:var(--space-6);border:1px solid var(--color-border)">
+        <div style="display:flex;justify-content:space-between;padding-bottom:var(--space-3);border-bottom:1px solid var(--color-border);margin-bottom:var(--space-3)">
+          <div>
+            <span style="font-size:var(--fs-xs);color:var(--color-text-muted)">Order ID</span>
+            <div style="font-weight:var(--fw-bold);color:var(--color-primary);font-size:var(--fs-base)" id="success-order-id">NH-ORD-00000</div>
+          </div>
+          <div style="text-align:right">
+            <span style="font-size:var(--fs-xs);color:var(--color-text-muted)">Tracking Number</span>
+            <div style="font-weight:var(--fw-semibold);color:var(--color-accent);font-size:var(--fs-sm)" id="success-tracking">DEL-IN-0000000</div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);font-size:var(--fs-xs);color:var(--color-text-secondary)">
+          <div>
+            <strong>Deliver To:</strong>
+            <p id="success-customer-info" style="margin-top:2px"></p>
+          </div>
+          <div>
+            <strong>Payment Mode:</strong>
+            <p id="success-payment-info" style="margin-top:2px"></p>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:var(--space-3);justify-content:center;flex-wrap:wrap">
+        <a href="account.html?tab=orders" class="btn btn--primary" id="btn-view-order-acc">View Order in My Account</a>
+        <a href="shop.html" class="btn btn--ghost">Continue Shopping</a>
+        <button onclick="window.print()" class="btn btn--outline-primary" style="display:flex;align-items:center;gap:6px">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Print Invoice
+        </button>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+<!-- Scripts -->
+<script src="../js/data.js"></script>
+<script src="../js/components.js"></script>
+<script src="../js/checkout.js"></script>
+</body>
+</html>

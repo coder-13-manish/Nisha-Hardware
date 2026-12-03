@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="theme-color" content="#1a2e5a">
+
+  <!-- SEO Meta Tags -->
+  <title>Nisha Hardware — Water Pumps, Pipes & Plumbing Supplies</title>
+  <meta name="description" content="Nisha Hardware — Your trusted source for water pumps, CPVC pipes, UPVC pipes, bathroom fittings, pipe fittings, and plumbing supplies. Quality products at great prices.">
+  <meta name="keywords" content="water pump, CPVC pipe, UPVC pipe, PVC pipe, bathroom fittings, plumbing supplies, pipe fittings, submersible pump, hardware store">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="#">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nisha Hardware — Water Pumps, Pipes & Plumbing Supplies">
+  <meta property="og:description" content="Everything your home needs, all in one place. Quality water pumps, pipes, fittings, taps, and hardware essentials at great prices.">
+  <meta property="og:image" content="assets/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/homepage.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%231a2e5a'/><path d='M50 20 Q65 35 65 55 Q65 70 50 80 Q35 70 35 55 Q35 35 50 20Z' fill='%23f47b20'/></svg>">
+</head>
+<body>
+
+<!-- ── Announcement Bar ── -->
+<div class="announce-bar" id="announce-bar" role="banner" aria-label="Announcements">
+  <div class="container">
+    <div class="announce-bar__inner">
+      <div class="announce-bar__marquee-wrap">
+        <div class="announce-bar__marquee" id="announce-marquee">
+          <span id="announce-text">Welcome to Nisha Hardware — Quality Products, Trusted Service!</span>
+          <span>Free delivery on orders above ₹999 &nbsp;|&nbsp; Shop Water Pumps, Pipes, Fittings & More</span>
+          <span>Genuine Products &nbsp;|&nbsp; Contact us on WhatsApp for bulk orders</span>
+          <span id="announce-text-dup">Welcome to Nisha Hardware — Quality Products, Trusted Service!</span>
+          <span>Free delivery on orders above ₹999 &nbsp;|&nbsp; Shop Water Pumps, Pipes, Fittings & More</span>
+          <span>Genuine Products &nbsp;|&nbsp; Contact us on WhatsApp for bulk orders</span>
+        </div>
+      </div>
+      <div class="announce-bar__actions">
+        <a href="pages/contact.html" class="announce-bar__link">Contact Us</a>
+        <a href="pages/shop.html?cat=water-pumps" class="announce-bar__link">Water Pumps</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Site Header ── -->
+<header class="site-header" id="site-header" role="banner">
+  <div class="container">
+    <div class="header__inner">
+
+      <!-- Mobile Menu Toggle -->
+      <button class="header__menu-toggle" id="mobile-nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="openMobileNav()">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+      <!-- Logo -->
+      <a href="index.html" class="header__logo" aria-label="Nisha Hardware — Home">
+        <div class="header__logo-mark">
+          <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="1.5">
+            <path d="M12 2 Q18 8 18 14 Q18 20 12 22 Q6 20 6 14 Q6 8 12 2Z"/>
+            <path d="M12 14 L12 18" stroke="rgba(244,123,32,0.9)" stroke-width="2"/>
+            <circle cx="12" cy="12" r="2" fill="rgba(244,123,32,0.8)" stroke="none"/>
+          </svg>
+        </div>
+        <div class="header__logo-text">
+          <span class="header__logo-name">Nisha <span>Hardware</span></span>
+          <span class="header__logo-tagline">Everything Your Home Needs</span>
+        </div>
+      </a>
+
+      <!-- Search -->
+      <div class="header__search" role="search">
+        <form class="search-form" id="search-form" action="pages/shop.html" method="get" autocomplete="off">
+          <input
+            class="search-form__input"
+            type="search"
+            name="q"
+            id="search-input"
+            placeholder="Search pumps, pipes, fittings, taps..."
+            aria-label="Search products"
+            autocomplete="off">
+          <button class="search-form__btn" type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="2.5" stroke-linecap="round">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+          </button>
+        </form>
+        <div class="search-autocomplete" id="search-autocomplete" role="listbox" aria-label="Search suggestions"></div>
+      </div>
+
+      <!-- Actions -->
+      <div class="header__actions">
+        <a href="pages/account.html" class="header__action-btn" id="account-btn" aria-label="My Account" title="My Account">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+        <a href="pages/wishlist.html" class="header__action-btn" aria-label="Wishlist" title="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="header__action-badge header__action-badge--wishlist" id="wishlist-badge" style="display:none">0</span>
+        </a>
+        <button class="header__action-btn" onclick="openCart()" aria-label="Shopping Cart" title="Shopping Cart" id="cart-btn">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="header__action-badge header__action-badge--cart" id="cart-badge">0</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- ── Main Navigation ── -->
+<nav class="site-nav" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="site-nav__inner">
+
+      <a href="index.html" class="site-nav__link is-active">Home</a>
+
+      <a href="pages/shop.html" class="site-nav__link">Shop All</a>
+
+      <!-- Water Pumps Dropdown -->
+      <div class="site-nav__item">
+        <a href="pages/shop.html?cat=water-pumps" class="site-nav__link">
+          Water Pumps
+          <svg class="site-nav__chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="nav-dropdown" style="grid-template-columns:1fr;">
+          <div>
+            <p class="nav-dropdown__section-title">Water Pumps & Motors</p>
+            <div class="nav-dropdown__grid">
+              <a href="pages/shop.html?cat=water-pumps&sub=domestic-pumps" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83"/></svg>
+                Domestic Water Pumps
+              </a>
+              <a href="pages/shop.html?cat=water-pumps&sub=submersible-pumps" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83"/></svg>
+                Submersible Pumps
+              </a>
+              <a href="pages/shop.html?cat=water-pumps&sub=centrifugal-pumps" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg>
+                Centrifugal Pumps
+              </a>
+              <a href="pages/shop.html?cat=water-pumps&sub=self-priming" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg>
+                Self-Priming Pumps
+              </a>
+              <a href="pages/shop.html?cat=water-pumps&sub=booster-pumps" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg>
+                Booster Pumps
+              </a>
+              <a href="pages/shop.html?cat=water-pumps&sub=pressure-pumps" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg>
+                Pressure Pumps
+              </a>
+              <a href="pages/shop.html?cat=water-pumps&sub=pump-accessories" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg>
+                Pump Accessories
+              </a>
+              <a href="pages/shop.html?cat=water-pumps&sub=motor-spares" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/></svg>
+                Motor Spare Parts
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pipes Dropdown -->
+      <div class="site-nav__item">
+        <a href="pages/shop.html?cat=pipes" class="site-nav__link">
+          Pipes & Fittings
+          <svg class="site-nav__chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="nav-dropdown" style="grid-template-columns:1fr 1fr;">
+          <div>
+            <p class="nav-dropdown__section-title">Pipes</p>
+            <div class="nav-dropdown__grid" style="grid-template-columns:1fr;">
+              <a href="pages/shop.html?cat=pipes&sub=cpvc-pipes" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18"/></svg>CPVC Pipes (Hot & Cold)
+              </a>
+              <a href="pages/shop.html?cat=pipes&sub=upvc-pipes" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18"/></svg>UPVC Pressure Pipes
+              </a>
+              <a href="pages/shop.html?cat=pipes&sub=pvc-pipes" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18"/></svg>PVC Pipes
+              </a>
+              <a href="pages/shop.html?cat=pipes&sub=hdpe-pipes" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18"/></svg>HDPE Pipes
+              </a>
+            </div>
+          </div>
+          <div>
+            <p class="nav-dropdown__section-title">Pipe Fittings</p>
+            <div class="nav-dropdown__grid" style="grid-template-columns:1fr;">
+              <a href="pages/shop.html?cat=pipe-fittings&sub=elbows" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></svg>Elbows & Bends
+              </a>
+              <a href="pages/shop.html?cat=pipe-fittings&sub=tees" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></svg>Tees
+              </a>
+              <a href="pages/shop.html?cat=pipe-fittings&sub=couplings" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></svg>Couplings & Unions
+              </a>
+              <a href="pages/shop.html?cat=pipe-fittings&sub=valves" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></svg>Valves & Gate Valves
+              </a>
+              <a href="pages/shop.html?cat=pipe-fittings" class="nav-dropdown__link">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></svg>View All Fittings →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="pages/shop.html?cat=bathroom-fittings" class="site-nav__link">Bathroom Fittings</a>
+      <a href="pages/shop.html?cat=plumbing-hardware" class="site-nav__link">Plumbing</a>
+      <a href="pages/shop.html" class="site-nav__link">Hardware</a>
+      <a href="pages/offers.html" class="site-nav__link site-nav__link--offers">🎁 Offers</a>
+      <a href="pages/contact.html" class="site-nav__link">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ── MAIN CONTENT ── -->
+<main id="main-content">
+
+  <!-- ── Hero Section ── -->
+  <section class="hero" aria-label="Featured offer">
+    <div class="hero__bg-pattern" aria-hidden="true"></div>
+    <div class="hero__bg-glow" aria-hidden="true"></div>
+    <div class="hero__bg-glow-2" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <span class="hero__badge">Trusted Since Day One</span>
+          <h1 class="hero__title">
+            Your Trusted Partner for Every<br>
+            <span class="hero__title-accent">Plumbing & Hardware</span> Need
+          </h1>
+          <p class="hero__subtitle">
+            Quality water pumps, pipes, fittings, taps, and hardware essentials at great prices. Delivered to your door.
+          </p>
+          <div class="hero__cta">
+            <a href="pages/shop.html" class="btn btn--primary btn--lg">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="18" height="18"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              Shop Now
+            </a>
+            <a href="#categories" class="btn btn--outline-white btn--lg">
+              Explore Categories
+            </a>
+          </div>
+          <div class="hero__trust-pills">
+            <span class="hero__trust-pill">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="14" height="14"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              Genuine Products
+            </span>
+            <span class="hero__trust-pill">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="14" height="14"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              Fast Delivery
+            </span>
+            <span class="hero__trust-pill">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="14" height="14"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Secure Payments
+            </span>
+            <span class="hero__trust-pill">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="14" height="14"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.19 11.9a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.12 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+              Customer Support
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Visual -->
+        <div class="hero__visual">
+          <div class="hero__image-frame">
+            <img class="hero__image" src="assets/hero-banner.png" alt="Water pumps, pipes, and plumbing supplies at Nisha Hardware" loading="eager">
+            <div class="hero__image-overlay"></div>
+          </div>
+          <div class="hero__stat-card hero__stat-card--1">
+            <div class="hero__stat-icon">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="20" height="20"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+            </div>
+            <div>
+              <div class="hero__stat-num">500+</div>
+              <div class="hero__stat-label">Products in Stock</div>
+            </div>
+          </div>
+          <div class="hero__stat-card hero__stat-card--2">
+            <div class="hero__stat-icon">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="20" height="20"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <div class="hero__stat-num">1000+</div>
+              <div class="hero__stat-label">Happy Customers</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Category Quick Strip ── -->
+  <div class="cat-strip" role="navigation" aria-label="Quick category navigation">
+    <div class="container container--wide">
+      <div class="cat-strip__inner" id="cat-strip-inner">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Categories Grid ── -->
+  <section class="section-categories" id="categories" aria-labelledby="categories-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Browse By Category</span>
+        <h2 class="section-title" id="categories-heading">Shop Our Categories</h2>
+        <p class="section-subtitle">Find exactly what you need — from water pumps and pipes to bathroom fittings and hardware tools.</p>
+        <div class="divider--accent"></div>
+      </div>
+      <div class="categories-grid" id="categories-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Bestselling Products ── -->
+  <section class="section-products" aria-labelledby="bestsellers-heading">
+    <div class="container">
+      <div class="flex-between" style="margin-bottom:var(--space-8);flex-wrap:wrap;gap:var(--space-4)">
+        <div>
+          <span class="section-label">Most Popular</span>
+          <h2 class="section-title" id="bestsellers-heading" style="margin-bottom:0">Bestselling Products</h2>
+        </div>
+        <a href="pages/shop.html" class="btn btn--ghost btn--sm">View All Products →</a>
+      </div>
+
+      <div class="products-tabs" role="tablist" aria-label="Product categories">
+        <button class="products-tab is-active" role="tab" data-cat="all" aria-selected="true">All</button>
+        <button class="products-tab" role="tab" data-cat="water-pumps" aria-selected="false">Water Pumps</button>
+        <button class="products-tab" role="tab" data-cat="pipes" aria-selected="false">Pipes</button>
+        <button class="products-tab" role="tab" data-cat="pipe-fittings" aria-selected="false">Pipe Fittings</button>
+        <button class="products-tab" role="tab" data-cat="bathroom-fittings" aria-selected="false">Bathroom</button>
+        <button class="products-tab" role="tab" data-cat="plumbing-hardware" aria-selected="false">Hardware</button>
+      </div>
+
+      <div class="products-grid" id="bestsellers-grid" role="list">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Offer Banner ── -->
+  <div class="container" style="padding-top:0;padding-bottom:var(--space-8)">
+    <div class="offer-banner">
+      <div>
+        <div class="offer-banner__tag">🎉 Special Offer</div>
+        <h2 class="offer-banner__title">Bulk Order Discounts<br>Available!</h2>
+        <p class="offer-banner__subtitle">Planning a construction project? Contact us for special pricing on bulk orders of pipes, fittings, and water pumps.</p>
+        <div class="offer-banner__cta">
+          <a href="pages/contact.html" class="btn btn--white btn--lg">Talk to Us</a>
+          <a id="whatsapp-offer-btn" href="#" class="btn btn--outline-white btn--lg">WhatsApp Order</a>
+        </div>
+      </div>
+      <div class="offer-banner__badge">
+        <div class="offer-banner__badge-pct">25%</div>
+        <div class="offer-banner__badge-label">OFF on bulk</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Featured Products ── -->
+  <section class="section-products section-products--alt" aria-labelledby="featured-heading">
+    <div class="container">
+      <div class="flex-between" style="margin-bottom:var(--space-8);flex-wrap:wrap;gap:var(--space-4)">
+        <div>
+          <span class="section-label">Hand-Picked For You</span>
+          <h2 class="section-title" id="featured-heading" style="margin-bottom:0">Featured Products</h2>
+        </div>
+        <a href="pages/shop.html?filter=featured" class="btn btn--ghost btn--sm">View All Featured →</a>
+      </div>
+      <div class="products-grid" id="featured-grid" role="list">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Why Choose Nisha Hardware ── -->
+  <section class="section-features" aria-labelledby="features-heading">
+    <div class="container">
+      <div class="section-header" style="position:relative;z-index:1">
+        <span class="section-label">Why Choose Us</span>
+        <h2 class="section-title" id="features-heading">Why Choose Nisha Hardware?</h2>
+        <p class="section-subtitle">We're committed to delivering genuine products, transparent pricing, and exceptional service — every single time.</p>
+        <div class="divider--accent"></div>
+      </div>
+      <div class="features-grid" style="position:relative;z-index:1">
+        <div class="feature-card animate-fade-in-up">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" width="30" height="30"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <h3 class="feature-card__title">Quality Guaranteed</h3>
+          <p class="feature-card__desc">We stock only genuine, tested products from trusted manufacturers. No substandard goods — ever.</p>
+        </div>
+        <div class="feature-card animate-fade-in-up delay-100">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" width="30" height="30"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3 class="feature-card__title">Transparent Pricing</h3>
+          <p class="feature-card__desc">See the full price before you pay — including taxes and delivery charges. No hidden fees or surprises.</p>
+        </div>
+        <div class="feature-card animate-fade-in-up delay-200">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" width="30" height="30"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3 class="feature-card__title">Secure Payments</h3>
+          <p class="feature-card__desc">Pay safely via UPI, debit/credit card, or net banking. We also offer Cash on Delivery for your comfort.</p>
+        </div>
+        <div class="feature-card animate-fade-in-up delay-300">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" width="30" height="30"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3 class="feature-card__title">Expert Support</h3>
+          <p class="feature-card__desc">Not sure which pump or pipe size to choose? Our team is available on call and WhatsApp to guide you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How to Order ── -->
+  <section class="section-howto" aria-labelledby="howto-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Simple Shopping</span>
+        <h2 class="section-title" id="howto-heading">How Easy Ordering Works</h2>
+        <p class="section-subtitle">Order your plumbing and hardware supplies in just 4 easy steps.</p>
+        <div class="divider--accent"></div>
+      </div>
+      <div class="howto-steps">
+        <div class="howto-step animate-fade-in-up">
+          <div class="howto-step__num">1</div>
+          <h3 class="howto-step__title">Browse & Search</h3>
+          <p class="howto-step__desc">Use the search bar or browse our categories to find the exact product you need.</p>
+        </div>
+        <div class="howto-step animate-fade-in-up delay-100">
+          <div class="howto-step__num">2</div>
+          <h3 class="howto-step__title">Add to Cart</h3>
+          <p class="howto-step__desc">Select the right size, quantity, and variant, then click Add to Cart.</p>
+        </div>
+        <div class="howto-step animate-fade-in-up delay-200">
+          <div class="howto-step__num">3</div>
+          <h3 class="howto-step__title">Enter Delivery Details</h3>
+          <p class="howto-step__desc">Provide your name, mobile number, and delivery address. We support all Indian pincodes we serve.</p>
+        </div>
+        <div class="howto-step animate-fade-in-up delay-300">
+          <div class="howto-step__num">4</div>
+          <h3 class="howto-step__title">Pay & Track</h3>
+          <p class="howto-step__desc">Pay securely via UPI, card, or Cash on Delivery. Track your order with real-time status updates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Customer Reviews ── -->
+  <section class="section-reviews" aria-labelledby="reviews-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Customer Feedback</span>
+        <h2 class="section-title" id="reviews-heading">What Our Customers Say</h2>
+        <p class="section-subtitle">Reviews shown here are collected from verified purchasers only. We never display fake reviews.</p>
+        <div class="divider--accent"></div>
+      </div>
+
+      <div class="reviews-notice">
+        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        Reviews from real customers will appear here after they are collected. No reviews are fabricated or pre-populated. The review system will be activated in Stage 2.
+      </div>
+
+      <div class="reviews-summary">
+        <div class="reviews-summary__score">
+          <div class="reviews-summary__num">—</div>
+          <div class="stars reviews-summary__stars">
+            <svg viewBox="0 0 24 24" width="20" style="color:#d1d5db;fill:#d1d5db;stroke:none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" width="20" style="color:#d1d5db;fill:#d1d5db;stroke:none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" width="20" style="color:#d1d5db;fill:#d1d5db;stroke:none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" width="20" style="color:#d1d5db;fill:#d1d5db;stroke:none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" width="20" style="color:#d1d5db;fill:#d1d5db;stroke:none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="reviews-summary__count">No reviews yet</p>
+        </div>
+        <div class="reviews-summary__divider"></div>
+        <div class="reviews-summary__bars">
+          <p style="font-size:var(--fs-sm);color:var(--color-text-muted);text-align:center">Customer reviews will be displayed here once orders are placed and reviews are submitted.</p>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top:var(--space-6)">
+        <p style="font-size:var(--fs-sm);color:var(--color-text-muted);margin-bottom:var(--space-4)">Be our first customer and share your experience!</p>
+        <a href="pages/shop.html" class="btn btn--primary">Shop Now & Leave a Review</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact Section ── -->
+  <section class="section-contact" id="contact-section" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title" id="contact-heading">Contact Nisha Hardware</h2>
+        <p class="section-subtitle">Questions about products, bulk orders, or delivery? We're here to help.</p>
+        <div class="divider--accent"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <!-- Contact details are placeholders — set via Admin Dashboard -->
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" width="22" height="22"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18.9a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.08 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <p class="contact-item__label">Phone</p>
+              <p class="contact-item__value" id="contact-phone">
+                <a href="tel:+917667088102" id="contact-phone-link">+91 76670 88102</a>
+              </p>
+              <p class="contact-item__sub">Call us for product queries</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" width="22" height="22"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <p class="contact-item__label">Email</p>
+              <p class="contact-item__value" id="contact-email">
+                <a href="mailto:manish.kumar001aa@gmail.com" id="contact-email-link">manish.kumar001aa@gmail.com</a>
+              </p>
+              <p class="contact-item__sub">Send inquiries & bulk quotations</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="#25d366" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.9 0C5.335 0 .007 5.328 0 11.893c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.328 11.897-11.893 0-3.18-1.23-6.162-3.468-8.41A11.82 11.82 0 0 0 11.9 0z"/></svg>
+            </div>
+            <div>
+              <p class="contact-item__label">WhatsApp</p>
+              <p class="contact-item__value">
+                <a href="#" id="whatsapp-main-link">Chat on WhatsApp</a>
+              </p>
+              <p class="contact-item__sub" id="whatsapp-sub">Available daily for instant chat</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" width="22" height="22"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <p class="contact-item__label">Address</p>
+              <p class="contact-item__value" id="contact-address">Raili English Chowk, 803221, Barh, Bihar</p>
+              <p class="contact-item__sub" id="contact-hours">Mon – Sat: 8:30 AM – 8:30 PM (Sun: 9:30 AM – 4:00 PM)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-placeholder">
+          <h3 class="contact-placeholder__title">Need Help? Talk to Us!</h3>
+          <p class="contact-placeholder__sub">We're happy to answer product questions, check availability, suggest the right pump size, or assist with bulk orders.</p>
+          <a id="whatsapp-contact-btn" href="#" class="whatsapp-btn">
+            <svg viewBox="0 0 24 24" fill="white" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.9 0C5.335 0 .007 5.328 0 11.893c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.328 11.897-11.893 0-3.18-1.23-6.162-3.468-8.41A11.82 11.82 0 0 0 11.9 0z"/></svg>
+            Chat on WhatsApp
+          </a>
+          <p style="font-size:var(--fs-xs);color:var(--color-text-muted);margin-bottom:var(--space-6)">A WhatsApp chat is not a confirmed order. Orders must be placed and paid through this website.</p>
+          <a href="pages/contact.html" class="btn btn--secondary btn--full">Full Contact Page →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── Site Footer ── -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-main">
+      <!-- Brand Column -->
+      <div>
+        <a href="index.html" class="header__logo" style="margin-bottom:var(--space-4);display:flex">
+          <div class="header__logo-mark">
+            <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="1.5" width="26" height="26">
+              <path d="M12 2 Q18 8 18 14 Q18 20 12 22 Q6 20 6 14 Q6 8 12 2Z"/>
+              <circle cx="12" cy="12" r="2" fill="rgba(244,123,32,0.8)" stroke="none"/>
+            </svg>
+          </div>
+          <div class="header__logo-text">
+            <span class="header__logo-name" style="color:white">Nisha <span>Hardware</span></span>
+            <span class="header__logo-tagline" style="color:rgba(255,255,255,0.5)">Everything Your Home Needs</span>
+          </div>
+        </a>
+        <p class="footer-brand__tagline">Your trusted partner for water pumps, pipes, fittings, and hardware supplies. Quality products, honest prices.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social__btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="footer-social__btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><path fill="none" stroke="white" stroke-width="2" d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><circle fill="white" stroke="none" cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+          <a href="#" class="footer-social__btn" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="white" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+          <a id="footer-whatsapp" href="#" class="footer-social__btn" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.9 0C5.335 0 .007 5.328 0 11.893c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.688 1.448h.005c6.554 0 11.89-5.328 11.897-11.893 0-3.18-1.23-6.162-3.468-8.41A11.82 11.82 0 0 0 11.9 0z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="footer-col__title">Quick Links</h3>
+        <a href="index.html" class="footer-col__link">Home</a>
+        <a href="pages/shop.html" class="footer-col__link">Shop All Products</a>
+        <a href="pages/shop.html?cat=water-pumps" class="footer-col__link">Water Pumps</a>
+        <a href="pages/shop.html?cat=pipes" class="footer-col__link">Pipes</a>
+        <a href="pages/shop.html?cat=bathroom-fittings" class="footer-col__link">Bathroom Fittings</a>
+        <a href="pages/offers.html" class="footer-col__link">Offers & Deals</a>
+        <a href="pages/contact.html" class="footer-col__link">Contact Us</a>
+      </div>
+
+      <!-- Customer Service -->
+      <div>
+        <h3 class="footer-col__title">Customer Service</h3>
+        <a href="pages/account.html" class="footer-col__link">My Account</a>
+        <a href="pages/login.html" class="footer-col__link">Customer Login</a>
+        <a href="pages/signup.html" class="footer-col__link">Create Account</a>
+        <a href="pages/account.html?tab=orders" class="footer-col__link">Track My Order</a>
+        <a href="pages/policies.html#returns" class="footer-col__link">Returns & Exchanges</a>
+        <a href="pages/policies.html#warranty" class="footer-col__link">Warranty Information</a>
+        <a href="pages/policies.html#shipping" class="footer-col__link">Delivery Policy</a>
+        <a href="pages/contact.html#faq" class="footer-col__link">FAQs</a>
+      </div>
+
+      <!-- Legal & Info -->
+      <div>
+        <h3 class="footer-col__title">Information</h3>
+        <a href="pages/policies.html#privacy" class="footer-col__link">Privacy Policy</a>
+        <a href="pages/policies.html#terms" class="footer-col__link">Terms of Service</a>
+        <a href="pages/policies.html#refund" class="footer-col__link">Refund Policy</a>
+        <a href="pages/about.html" class="footer-col__link">About Nisha Hardware</a>
+        <a href="pages/login.html?role=admin" class="footer-col__link" style="color:var(--color-accent)">Admin Portal →</a>
+        <div style="margin-top:var(--space-5)">
+          <p style="font-size:var(--fs-xs);color:rgba(255,255,255,0.4);margin-bottom:var(--space-2)">Business Hours</p>
+          <p style="font-size:var(--fs-xs);color:rgba(255,255,255,0.7)" id="footer-hours">Mon – Sat: 8:30 AM – 8:30 PM (Sun: 9:30 AM – 4:00 PM)</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p class="footer-bottom__copy">© 2026 Nisha Hardware, Raili English Chowk, 803221, Barh. All rights reserved.</p>
+      <div class="footer-bottom__payments">
+        <span class="payment-icon">UPI</span>
+        <span class="payment-icon">Visa</span>
+        <span class="payment-icon">MC</span>
+        <span class="payment-icon">RuPay</span>
+        <span class="payment-icon">NetBanking</span>
+        <span class="payment-icon">COD</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ── Cart Sidebar ── -->
+<div class="cart-sidebar" id="cart-sidebar" role="dialog" aria-label="Shopping cart" aria-modal="true">
+  <div class="cart-sidebar__backdrop" onclick="closeCart()"></div>
+  <div class="cart-sidebar__panel">
+    <div class="cart-sidebar__header">
+      <h2 class="cart-sidebar__title">Shopping Cart <span id="cart-count" style="font-size:var(--fs-sm);font-weight:400;color:var(--color-text-muted)">(0 items)</span></h2>
+      <button class="cart-sidebar__close" onclick="closeCart()" aria-label="Close cart">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linecap="round" width="18" height="18">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-sidebar__items" id="cart-items">
+      <!-- Rendered by JS -->
+    </div>
+    <div class="cart-sidebar__footer">
+      <div class="cart-totals">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₹0</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Delivery</span>
+          <span id="cart-delivery">₹99</span>
+        </div>
+        <div class="cart-total-row cart-total-row--grand">
+          <span>Total</span>
+          <span id="cart-total">₹0</span>
+        </div>
+      </div>
+      <div class="cart-sidebar__cta">
+        <a href="pages/checkout.html" class="btn btn--primary btn--full" id="checkout-btn" onclick="closeCart()">
+          Proceed to Checkout
+        </a>
+        <button class="btn btn--ghost btn--full btn--sm" onclick="closeCart()">
+          Continue Shopping
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Mobile Navigation ── -->
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+  <div class="mobile-nav__backdrop" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav__panel">
+    <div class="mobile-nav__header">
+      <span class="mobile-nav__logo-text">Nisha <span>Hardware</span></span>
+      <button class="mobile-nav__close" onclick="closeMobileNav()" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linecap="round" width="18" height="18">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-nav__search">
+      <form class="search-form" action="pages/shop.html" method="get">
+        <input class="search-form__input" type="search" name="q" placeholder="Search products..." aria-label="Search">
+        <button class="search-form__btn" type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" stroke="white" fill="none" stroke-width="2.5" stroke-linecap="round" width="18" height="18"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="mobile-nav__links">
+      <a href="index.html" class="mobile-nav__link">🏠 Home</a>
+      <a href="pages/shop.html" class="mobile-nav__link">🛍️ Shop All</a>
+
+      <button class="mobile-nav__link" onclick="toggleMobileSubnav(this)">
+        💧 Water Pumps
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="mobile-nav__sub">
+        <a href="pages/shop.html?cat=water-pumps&sub=domestic-pumps" class="mobile-nav__sub-link">Domestic Water Pumps</a>
+        <a href="pages/shop.html?cat=water-pumps&sub=submersible-pumps" class="mobile-nav__sub-link">Submersible Pumps</a>
+        <a href="pages/shop.html?cat=water-pumps&sub=booster-pumps" class="mobile-nav__sub-link">Booster Pumps</a>
+        <a href="pages/shop.html?cat=water-pumps" class="mobile-nav__sub-link">All Water Pumps →</a>
+      </div>
+
+      <button class="mobile-nav__link" onclick="toggleMobileSubnav(this)">
+        🔧 Pipes & Fittings
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" width="16" height="16"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <div class="mobile-nav__sub">
+        <a href="pages/shop.html?cat=pipes&sub=cpvc-pipes" class="mobile-nav__sub-link">CPVC Pipes</a>
+        <a href="pages/shop.html?cat=pipes&sub=upvc-pipes" class="mobile-nav__sub-link">UPVC Pipes</a>
+        <a href="pages/shop.html?cat=pipes&sub=pvc-pipes" class="mobile-nav__sub-link">PVC Pipes</a>
+        <a href="pages/shop.html?cat=pipe-fittings" class="mobile-nav__sub-link">All Pipe Fittings →</a>
+      </div>
+
+      <a href="pages/shop.html?cat=bathroom-fittings" class="mobile-nav__link">🚿 Bathroom Fittings</a>
+      <a href="pages/shop.html?cat=plumbing-hardware" class="mobile-nav__link">🔩 Plumbing & Hardware</a>
+      <a href="pages/offers.html" class="mobile-nav__link mobile-nav__link--offers">🎁 Offers</a>
+      <a href="pages/contact.html" class="mobile-nav__link">📞 Contact Us</a>
+    </div>
+    <div class="mobile-nav__footer">
+      <a href="pages/account.html" class="mobile-nav__footer-btn">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" width="18" height="18"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        My Account
+      </a>
+      <a href="pages/account.html?tab=orders" class="mobile-nav__footer-btn">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.75" width="18" height="18"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        Track Orders
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ── Mobile Cart Bar ── -->
+<div class="mobile-cart-bar" id="mobile-cart-bar">
+  <div class="mobile-cart-bar__inner">
+    <div class="mobile-cart-bar__info">
+      <div class="mobile-cart-bar__count">0 items</div>
+      <div class="mobile-cart-bar__total">₹0</div>
+    </div>
+    <button class="btn btn--primary" onclick="openCart()">
+      View Cart
+    </button>
+    <a href="pages/checkout.html" class="btn btn--accent" style="background:var(--color-accent);color:white;border-color:var(--color-accent)">
+      Checkout
+    </a>
+  </div>
+</div>
+
+<!-- ── Toast Container ── -->
+<div class="toast-container" id="toast-container" aria-live="polite" aria-label="Notifications"></div>
+
+<!-- Scripts -->
+<script src="js/data.js"></script>
+<script src="js/components.js"></script>
+<script src="js/homepage.js"></script>
+
+</body>
+</html>
