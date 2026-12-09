@@ -6,7 +6,7 @@ body {
 }
 
 body {
-  overflow-x: visible;
+  overflow-x: clip;
   padding-bottom: 0;
 }
 
@@ -449,6 +449,56 @@ body.has-mobile-cart-bar {
 
 /* Stack inline two-column page sections without changing their content. */
 @media (max-width: 639px) {
+  .hero__stat-card {
+    width: calc(50% - 1rem);
+    min-width: 0;
+    max-width: none;
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
+
+  .hero__stat-card--1 {
+    left: 0.5rem;
+    bottom: 0.75rem;
+  }
+
+  .hero__stat-card--2 {
+    top: 0.75rem;
+    right: 0.5rem;
+  }
+
+  .hero__stat-icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .cat-strip__inner {
+    width: max-content;
+    min-width: 100%;
+  }
+
+  .cat-strip__item {
+    flex: 0 0 auto;
+  }
+
+  .offer-banner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .offer-banner__cta {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .offer-banner__cta .btn {
+    flex: 1 1 140px;
+    min-width: 0;
+  }
+
+  .contact-item__value {
+    overflow-wrap: anywhere;
+  }
+
   .contact-grid-wrap,
   main [style*="grid-template-columns:1fr 1fr"],
   main [style*="grid-template-columns: 1fr 1fr"] {
@@ -475,6 +525,22 @@ body.has-mobile-cart-bar {
 
   .footer-bottom__copy {
     overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 359px) {
+  .header__logo {
+    gap: 0.25rem;
+  }
+
+  .header__logo-img,
+  .header__logo-mark {
+    width: 30px;
+    height: 30px;
+  }
+
+  .header__logo-name {
+    font-size: 0.75rem;
   }
 }
 
