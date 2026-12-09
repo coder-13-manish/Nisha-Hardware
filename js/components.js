@@ -349,12 +349,107 @@ function toggleWishlist(productId) {
 // ═══════════════════════════════════════════════
 function openMobileNav() {
   const nav = document.getElementById('mobile-nav');
-  if (nav) { nav.classList.add('is-open'); document.body.style.overflow = 'hidden'; }
+  if (nav) {
+    nav.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    const toggle = document.querySelector('.header__menu-toggle');
+    if (toggle) toggle.setAttribute('aria-expanded', 'true');
+    const closeButton = nav.querySelector('.mobile-nav__close');
+    if (closeButton) closeButton.focus();
+  }
 }
 
 function closeMobileNav() {
   const nav = document.getElementById('mobile-nav');
-  if (nav) { nav.classList.remove('is-open'); document.body.style.overflow = ''; }
+  if (nav) {
+    nav.classList.remove('is-open');
+    document.body.style.overflow = '';
+    const toggle = document.querySelector('.header__menu-toggle');
+    if (toggle) {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    }
+  }
+}
+
+function ensureMobileNav() {
+  const toggle = document.querySelector('.header__menu-toggle');
+  const siteNav = document.querySelector('.site-nav');
+  if (!toggle || !siteNav) return;
+
+  let mobileNav = document.getElementById('mobile-nav');
+  if (!mobileNav) {
+    mobileNav = document.createElement('div');
+    mobileNav.className = 'mobile-nav';
+    mobileNav.id = 'mobile-nav';
+    mobileNav.setAttribute('role', 'dialog');
+    mobileNav.setAttribute('aria-label', 'Mobile navigation');
+    mobileNav.setAttribute('aria-modal', 'true');
+
+    const links = Array.from(siteNav.querySelectorAll('.site-nav__link'))
+      .map(link => {
+        const item = document.createElement('a');
+        item.className = 'mobile-nav__link';
+        item.href = link.getAttribute('href') || '#';
+        item.textContent = link.textContent.trim();
+        if (link.classList.contains('site-nav__link--offers')) {
+          item.classList.add('mobile-nav__link--offers');
+        }
+        return item;
+      });
+
+    const shopLink = links.find(link => /shop/i.test(link.textContent));
+    const search = document.createElement('form');
+    search.className = 'mobile-nav__search';
+    search.method = 'get';
+    search.action = shopLink ? shopLink.getAttribute('href') : getRelPath('pages/shop.html');
+    search.innerHTML = `
+      <div class="search-form">
+        <input class="search-form__input" type="search" name="q" placeholder="Search products..." aria-label="Search products">
+        <button class="search-form__btn" type="submit" aria-label="Search">
+          ${Icons.search}
+        </button>
+      </div>`;
+
+    mobileNav.innerHTML = `
+      <div class="mobile-nav__backdrop"></div>
+      <div class="mobile-nav__panel">
+        <div class="mobile-nav__header">
+          <span class="mobile-nav__logo-text">Nisha <span>Hardware</span></span>
+          <button type="button" class="mobile-nav__close" aria-label="Close navigation menu">${Icons.close}</button>
+        </div>
+        <div class="mobile-nav__links"></div>
+        <div class="mobile-nav__footer"></div>
+      </div>`;
+
+    mobileNav.querySelector('.mobile-nav__links').append(...links);
+    mobileNav.querySelector('.mobile-nav__header').after(search);
+    document.body.appendChild(mobileNav);
+
+    mobileNav.querySelector('.mobile-nav__backdrop').addEventListener('click', closeMobileNav);
+    mobileNav.querySelector('.mobile-nav__close').addEventListener('click', closeMobileNav);
+    mobileNav.querySelectorAll('.mobile-nav__link').forEach(link => {
+      link.addEventListener('click', closeMobileNav);
+    });
+  }
+
+  toggle.setAttribute('aria-haspopup', 'dialog');
+  toggle.setAttribute('aria-controls', 'mobile-nav');
+  if (!toggle.hasAttribute('aria-expanded')) toggle.setAttribute('aria-expanded', 'false');
+
+  if (!mobileNav.querySelector('.mobile-nav__search')) {
+    const shopLink = siteNav.querySelector('.site-nav__link[href*="shop"]');
+    const search = document.createElement('form');
+    search.className = 'mobile-nav__search';
+    search.method = 'get';
+    search.action = shopLink ? shopLink.getAttribute('href') : getRelPath('pages/shop.html');
+    search.innerHTML = `
+      <div class="search-form">
+        <input class="search-form__input" type="search" name="q" placeholder="Search products..." aria-label="Search products">
+        <button class="search-form__btn" type="submit" aria-label="Search">${Icons.search}</button>
+      </div>`;
+    mobileNav.querySelector('.mobile-nav__header').after(search);
+  }
 }
 
 // ═══════════════════════════════════════════════
@@ -526,6 +621,13 @@ function updateHeaderAuthUI() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+  ensureMobileNav();
+  document.body.classList.toggle('has-mobile-cart-bar', !!document.getElementById('mobile-cart-bar'));
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeMobileNav();
+  });
+
   if (!window.location.pathname.includes('/admin/')) {
     updateHeaderAuthUI();
     if (window.NH && window.NH.Auth) {
