@@ -133,13 +133,15 @@ function buildProductCard(product) {
 <article class="product-card" data-product-id="${product.id}" role="article" aria-label="${product.name}">
   ${product.isDemoData ? `<div style="position:absolute;top:0;left:0;right:0;background:#f59e0b;color:white;font-size:9px;font-weight:700;padding:2px 8px;z-index:10;text-align:center;letter-spacing:0.05em;">DEMO DATA — Add real products via Admin</div>` : ''}
   <div class="product-card__media">
-    ${hasImg
-      ? `<img class="product-card__img" src="${prodImg}" alt="${product.name}" loading="lazy">`
-      : `<div class="product-card__media-placeholder">
-          ${svgIcon(NH.CATEGORIES.find(c => c.id === product.category)?.icon || 'tag', 'icon--xl')}
-          <span class="product-card__media-placeholder-label">${product.name.replace('[DEMO] ', '')}</span>
-        </div>`
-    }
+    <a href="${prodUrl}" class="product-card__media-link" aria-label="View ${product.name}">
+      ${hasImg
+        ? `<img class="product-card__img" src="${prodImg}" alt="${product.name}" loading="lazy">`
+        : `<div class="product-card__media-placeholder">
+            ${svgIcon(NH.CATEGORIES.find(c => c.id === product.category)?.icon || 'tag', 'icon--xl')}
+            <span class="product-card__media-placeholder-label">${product.name.replace('[DEMO] ', '')}</span>
+          </div>`
+      }
+    </a>
     <div class="product-card__badges">
       ${discount > 0 ? `<span class="badge badge--accent">${discount}% OFF</span>` : ''}
       ${product.isBestseller ? `<span class="badge badge--primary">Bestseller</span>` : ''}
